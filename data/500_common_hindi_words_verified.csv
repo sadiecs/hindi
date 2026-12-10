@@ -1,0 +1,501 @@
+﻿Serial,Hindi,English
+1,नमस्ते,Hello
+2,शुभ प्रभात,Good morning
+3,शुभ संध्या,Good evening
+4,शुभ रात्रि,Good night
+5,अलविदा,Goodbye
+6,आपसे मिलकर ख़ुशी हुई,Nice to meet you
+7,आप कैसे हैं,How are you?
+8,मैं ठीक हूँ,I’m fine
+9,धन्यवाद,Thank you
+10,कोई बात नहीं,You’re welcome
+11,कृपया,please
+12,माफ़ कीजिये,I’m sorry
+13,कृपया,Please
+14,मुझे ... चाहिए,I’d like...
+15,हाँ,Yes
+16,नहीं,No
+17,ठीक है,It’s okay
+18,कोई बात नहीं,No problem
+19,सच में,Really?
+20,मुझे समझ में नहीं आ रहा,I don’t understand
+21,कृपया एक बार फिर से,"Once again, please"
+22,कृपया धीरे-धीरे,"Slower, please"
+23,मदद करो,Help!
+24,बहुत दिनों से मुलाक़ात नहीं हुई,Long time no see
+25,मुबारक हो,Congratulations! & About You
+26,क्या,what
+27,कौन,who
+28,कहाँ,where
+29,कब,when
+30,क्यों,why
+31,कैसे,how
+32,किस तरह,what kind
+33,कितने बजे हैं,What time is it?
+34,आपकी उम्र कितनी है,How old are you?
+35,आपका क्या नाम है,What’s your name?
+36,आप कहाँ से हैं,Where are you from?
+37,आप कहाँ रहते हैं,Where do you live?
+38,शौचालय कहाँ है,Where is the bathroom?
+39,मैं ...हूँ,I’m (name)
+40,मेरा नाम ... है,My name is…
+41,श्रीमान,Mr
+42,नाम,name
+43,नेपाली,Nepalese (nationality)
+44,बांग्लादेशी,Bangladeshi (nationality)
+45,जापान,Japan
+46,चीन,China
+47,अंग्रेज़ी,English
+48,मुझे यह पसंद है,I like it
+49,मुझे यह पसंद नहीं है,I don’t like it
+50,शौक़,hobby
+51,शून्य,zero
+52,एक,one
+53,दो,two
+54,तीन,three
+55,चार,four
+56,पाँच,five
+57,छह,six
+58,सात,seven
+59,आठ,eight
+60,नौ,nine
+61,दस,ten
+62,ग्यारह,eleven
+63,बारह,twelve
+64,बीस,twenty
+65,एक सौ,one hundred
+66,एक हज़ार,one thousand
+67,दस हज़ार,ten thousand
+68,पहला,first
+69,दूसरा,second
+70,तीसरा,third & Calendar
+71,आज,today
+72,कल,yesterday
+73,कल,tomorrow
+74,हफ़्ता,week
+75,साल,year
+76,महीना,month
+77,मिनट,minute
+78,घंटा,hour
+79,बजे,o’clock
+80,साढ़े,half past
+81,सुबह,AM
+82,शाम,PM
+83,घड़ी,clock
+84,सोमवार,Monday
+85,मंगलवार,Tuesday
+86,बुधवार,Wednesday
+87,गुरुवार,Thursday
+88,शुक्रवार,Friday
+89,शनिवार,Saturday
+90,इतवार,Sunday
+91,जनवरी,January
+92,फ़रवरी,February
+93,मार्च,March
+94,अप्रैल,April
+95,मई,May
+96,जून,June
+97,जुलाई,July
+98,अगस्त,August
+99,सितम्बर,September
+100,अक्टूबर,October
+101,नवम्बर,November
+102,दिसम्बर,December
+103,सुबह,morning
+104,रात,nighttime
+105,अब,now
+106,जन्मदिन,birthday
+107,महिला,woman
+108,आदमी,man
+109,लड़की,girl
+110,लड़का,boy
+111,बच्चा,baby
+112,बच्चा,child
+113,वयस्क,adult
+114,दोस्त,friend
+115,पति,husband
+116,पत्नी,wife
+117,बेटी,daughter
+118,बेटा,son
+119,बड़ा भाई,older brother
+120,बड़ी बहन,older sister
+121,छोटा भाई,younger brother
+122,छोटी बहन,younger sister
+123,दादा,grandfather
+124,दादी,grandmother
+125,चिकित्सक,doctor
+126,शिक्षिका,teacher
+127,पुलिस अधिकारी,police officer
+128,नर्स,nurse
+129,रसोइया,cook
+130,अभियंता,engineer
+131,कार्यालय कार्यकर्ता,office worker
+132,क्लर्क,clerk
+133,वेटर,waiter
+134,वेट्रेस,waitress
+135,ड्राइवर,driver
+136,अग्निशामक व्यक्ति,firefighter
+137,गृहिणी,housewife
+138,वकील,lawyer & Health
+139,शरीर,body
+140,सर,head
+141,चेहरा,face
+142,आँख,eye
+143,नाक,nose
+144,मुँह,mouth
+145,कान,ear
+146,दाँत,teeth
+147,बाल,hair
+148,हाथ,hand
+149,उंगली,finger
+150,बाँह,arm
+151,पैर,foot
+152,टांग,leg
+153,तोंद,belly
+154,दर्दनाक,painful
+155,ज़ुकाम,cold
+156,बीमार,sick
+157,बुख़ार,fever
+158,सिरदर्द,headache
+159,दवाई,medicine & Personality
+160,ख़ुश,happy
+161,उदास,sad
+162,नाराज़,angry
+163,थका हुआ/थकी हुई,tired
+164,व्यस्त,busy
+165,भूखा,hungry
+166,प्यासा,thirsty
+167,पेट भर जाना,full
+168,उत्साहपूर्ण,lively
+169,भयभीत,afraid
+170,अकेली,lonely
+171,दयालु,kind
+172,बोर,bored
+173,लंबा,tall
+174,नाटा,short
+175,घर,house
+176,कमरा,room
+177,शयनकक्ष,bedroom
+178,रसोई,kitchen
+179,स्नानघर,bathroom
+180,ड्रॉइंग रूम,living room
+181,बग़ीचा,garden
+182,दरवाज़ा,door
+183,खिड़की,window
+184,बिस्तर,bed
+185,कुर्सी,chair
+186,मेज़,table
+187,डेस्क,desk
+188,सोफ़ा,sofa
+189,फ्रिज,refrigerator
+190,टेलीविज़न,television
+191,शौचालय,toilet
+192,शॉवर,shower
+193,स्नान,bath
+194,तौलिया,towel
+195,टूथब्रश,toothbrush
+196,करना,do
+197,जाना,go
+198,आना,come
+199,देखना,see
+200,सुनना,hear
+201,बात करना,talk
+202,कहना,say
+203,खाना,eat
+204,पढ़ना,read
+205,एक पत्र लिखना,write a letter
+206,बनाना,make
+207,उपयोग करना,use
+208,सकना,can
+209,जागना,wake up
+210,नींद,sleep
+211,धोना,wash
+212,दाँत साफ़ करना,brush one’s teeth
+213,नहाना,bathe
+214,पढ़ाई करना,study
+215,खाना बनाना,cook
+216,ख़रीदना,buy
+217,इंतज़ार करना,wait
+218,मिलना,meet
+219,प्रवेश करना,enter
+220,छोड़ना,leave
+221,खड़ा होना,stand
+222,दौड़ना,run
+223,खुला,open
+224,बंद करना,close
+225,चालू करना,turn on
+226,बंद करना,turn off
+227,लेना,take
+228,पकड़ना,hold
+229,रखना,put
+230,देना,give
+231,पहनना,put on
+232,कॉल करना,call
+233,पढ़ाना,teach
+234,उत्तर,answer
+235,मदद,help
+236,शुरू,start
+237,ख़त्म,finish
+238,बनना,become
+239,आराम,rest
+240,चाहना,want
+241,पानी,water
+242,चाय,tea
+243,कॉफ़ी,coffee
+244,रस,juice
+245,दूध,milk
+246,बियर,beer
+247,वाइन,wine
+248,चावल,rice
+249,पके चावल,cooked rice
+250,डबल रोटी,bread
+251,अंडा,egg
+252,नूडल,noodle
+253,मांस,meat
+254,गोमांस,beef
+255,चिकन,chicken
+256,सूअर का मांस,pork
+257,मछली,fish
+258,बकरी का गोश्त,lamb
+259,हैमबर्गर,hamburger
+260,पिज़्ज़ा,pizza
+261,केक,cake
+262,नमक,salt
+263,शक्कर,sugar
+264,दोपहर का भोजन,lunch
+265,रात का भोजन,dinner
+266,डेज़र्ट,dessert
+267,स्वादिष्ट,delicious
+268,मीठा,sweet
+269,मसालेदार,spicy & Vegetables
+270,फल,fruit
+271,सेब,apple
+272,केला,banana
+273,संतरा,orange
+274,स्ट्रॉबेरी,strawberry
+275,अंगूर,grape
+276,तरबूज़,watermelon
+277,आड़ू,peach
+278,खरबूज़ा,melon
+279,सब्ज़ी,vegetable
+280,टमाटर,tomato
+281,गाजर,carrot
+282,प्याज़,onion
+283,आलू,potato
+284,खीरा,cucumber
+285,सलाद पत्ती,lettuce & Cooking
+286,मेनू,menu
+287,चॉपस्टिक,chopsticks
+288,चम्मच,spoon
+289,काँटा,fork
+290,चाकू,knife
+291,थाली,plate
+292,प्याला,cup
+293,पीने का गिलास,drinking glass
+294,काटना,cut & Accessories
+295,कपड़े,clothing
+296,कमीज़,shirt
+297,टी-शर्ट,T-shirt
+298,पैंट,pants
+299,जींस,jeans
+300,स्कर्ट,skirt
+301,ड्रेस,dress
+302,कोट,coat
+303,जैकेट,jacket
+304,स्वेटर,sweater
+305,सूट,suit
+306,टाई,necktie
+307,जूते,shoe
+308,मोज़े,sock
+309,स्नीकर्स,sneaker
+310,टोपी,hat
+311,छाता,umbrella
+312,चश्मा,glasses
+313,घड़ी,watch
+314,बैग,bag
+315,बटुआ,wallet
+316,अंडरवियर,underwear
+317,दुकान,store
+318,सुपरमार्केट,supermarket
+319,सुविधा स्टोर,convenience store
+320,डिपार्टमेंट स्टोर,department store
+321,बाज़ार,market
+322,ख़रीदारी,shopping
+323,पैसे,money
+324,नक़द,cash
+325,क्रेडिट कार्ड,credit card
+326,सिक्का,coin
+327,क़ीमत,price
+328,सस्ता,cheap
+329,महँगा,expensive
+330,उपहार,present
+331,जापानी येन,Japanese Yen Town
+332,शहर,city
+333,डाकखाना,post office
+334,पुस्तकालय,library
+335,बैंक,bank
+336,अस्पताल,hospital
+337,सिनेमा घर,movie theater
+338,उद्यान,park
+339,रेस्तरां,restaurant
+340,कैफ़े,café
+341,होटल,hotel
+342,सड़क,road
+343,बाहर,outside
+344,अंदर,inside
+345,बायां,left
+346,दायां,right
+347,सामने,front
+348,पीछे,back
+349,पास,near
+350,दूर,far
+351,उत्तर,north
+352,दक्षिण,south
+353,पूर्व,east
+354,पश्चिम,west & Travel
+355,रेलगाड़ी,train
+356,हवाई जहाज़,airplane
+357,बस,bus
+358,टैक्सी,taxi
+359,साइकिल,bicycle
+360,कार,car
+361,मोटरसाइकिल,motorcycle
+362,मेट्रो,subway
+363,रेलवे स्टेशन,train station
+364,बस स्टॉप,bus stop
+365,टिकट,ticket
+366,सफ़र करना,traveling
+367,पासपोर्ट,passport
+368,मानचित्र,map
+369,प्रवेश द्वार,entrance
+370,निकास,exit
+371,बुलेट ट्रेन,bullet train
+372,बदलना,transfer
+373,रिज़र्वेशन,reservation
+374,सीट,seat & Study
+375,विद्यालय,school
+376,कक्षा,classroom
+377,विद्यार्थी,student
+378,प्राथमिक विद्यालय,elementary school
+379,उच्च माध्यमिक विद्यालय,high school
+380,विश्वविद्यालय,university
+381,गृहकार्य,homework
+382,परीक्षा,test
+383,पाठ्यपुस्तक,textbook
+384,किताब,book
+385,शब्दकोष,dictionary
+386,नोटबुक,notebook
+387,पेंसिल,pencil
+388,पेन,pen
+389,रबर,eraser
+390,काग़ज़,paper
+391,प्रश्न,question
+392,गणित,math
+393,ग्रीष्मकालीन छुट्टियाँ,summer vacation
+394,शब्द,word & Communication
+395,नौकरी,job
+396,कंपनी,company
+397,कार्यालय,office
+398,बैठक,meeting
+399,टेलीफ़ोन,telephone
+400,मोबाइल फ़ोन,cellular phone
+401,ई-मेल,e-mail
+402,कंप्यूटर,computer
+403,लैपटॉप,laptop computer
+404,इंटरनेट,Internet
+405,पत्र,letter
+406,बॉस,boss
+407,सहकर्मी,coworker
+408,बसंत,spring
+409,ग्रीष्म,summer
+410,पतझड़,fall
+411,जाड़ा,winter
+412,मौसम,weather
+413,धूप निकलना,sunny
+414,बरसात,rain
+415,बर्फ़,snow
+416,बादल,cloud
+417,बादल छाना,cloudy
+418,हवा,wind
+419,ठंड,cold
+420,गर्मी,hot
+421,गरम,warm
+422,ठंडा,cool
+423,सूरज,sun
+424,भूकंप,earthquake & Animals
+425,पहाड़,mountain
+426,महासागर,ocean
+427,नदी,river
+428,झील,lake
+429,द्वीप,island
+430,समुद्रतट,beach
+431,पेड़,tree
+432,फूल,flower
+433,पत्थर,rock
+434,कुत्ता,dog
+435,बिल्ली,cat
+436,चिड़िया,bird
+437,गाय,cow
+438,सूअर,pig
+439,घोड़ा,horse
+440,खरगोश,rabbit
+441,चूहा,mouse
+442,शेर,lion
+443,बाघ,tiger
+444,जिराफ़,giraffe & Free Time
+445,फ़िल्म,movie
+446,संगीत,music
+447,पढ़ना,reading
+448,तस्वीर खींचना,take a picture
+449,साज़,musical instrument
+450,एनीमेशन,animation
+451,वीडियो गेम,video game
+452,खेल,sports
+453,फ़ुटबॉल,soccer
+454,बेसबॉल,baseball
+455,टेनिस,tennis
+456,बास्केटबॉल,basketball
+457,तैराकी,swimming
+458,स्कीइंग,skiing
+459,जॉगिंग,jogging
+460,गिटार,guitar
+461,पियानो,piano
+462,अख़बार,newspaper
+463,पत्रिका,magazine
+464,रेडियो,radio
+465,कैमरा,camera
+466,महोत्सव,festival Things
+467,अच्छा,good
+468,बुरा,bad
+469,बड़ा,big
+470,छोटा,small
+471,ख़ूबसूरत,pretty
+472,साफ़,clean
+473,गंदा,dirty
+474,आसान,easy
+475,कठिन,difficult
+476,रोमांचक,exciting
+477,नीरस,boring
+478,ऊँचा,high
+479,कम,low
+480,भारी,heavy
+481,देर,late
+482,महत्वपूर्ण,important
+483,चौड़ा,wide
+484,संकरी,narrow
+485,हल्का,light
+486,हल्का,light
+487,गहरा रंग,dark
+488,सही,correct
+489,रंग,color
+490,काला/काली,black
+491,सफ़ेद,white
+492,लाल,red
+493,नीला,blue
+494,पीला,yellow
+495,हरा/हरी,green
+496,भूरा/भूरी,brown
+497,गुलाबी,pink
+498,धूसर,gray
+499,नारंगी,orange
+500,बैंगनी,purple
