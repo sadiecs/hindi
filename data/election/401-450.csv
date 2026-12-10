@@ -1,0 +1,51 @@
+Serial,Hindi,English
+401,मतदान पार्टी,Polling party
+402,पोलिंग पार्टी/बूथ,Polling party/booth
+403,स्थल,Location
+404,विधानसभा,Assembly
+405,समस्त अपेक्षित सामग्री,All required materials
+406,ई०वी०एम०,EVM
+407,संचालन/टेस्ट कदापि न करें,Do not operate/test under any condition
+408,संचालन करना,To operate
+409,टेस्ट करना,To test
+410,सामग्री प्राप्त करते समय,While receiving materials
+411,बूथ पर पहुँचने पर,Upon reaching the booth
+412,किसी भी दशा में,Under no circumstances
+413,कनेक्शन करके,By connecting
+414,संचालन नहीं करें,Do not operate
+415,बी०यू०,BU (Ballot Unit)
+416,सी०यू०,CU (Control Unit)
+417,वी०वी०पैट,VVPAT
+418,यूनिक आईडी नं०,Unique ID number
+419,मतपत्र,Ballot paper
+420,स्क्रीन,Screen
+421,पंक्ति,Row
+422,दाहिनी साइड,Right side
+423,एड्रेस टैग,Address tag
+424,आर०ओ० द्वारा सील्ड,Sealed by RO
+425,को चेक करें,Check it
+426,छेड़छाड़,Tampering
+427,उम्मीदवारों के लिए,For candidates
+428,16 बटन,16 buttons
+429,ब्रेल लिपि में,In Braille script
+430,संख्या,Number
+431,बैलेट पेपर स्क्रीन,Ballot paper screen
+432,बैलेट यूनिट,Ballot Unit
+433,थमविल स्वीच विन्डो,Thumbwheel switch window
+434,उम्मीदवारों के लिए लैम्प,Lamps for candidates
+435,बैलेट यूनिट का ऊपरी और निचला भाग,Upper and lower part of Ballot Unit
+436,पिंक पेपर सील,Pink paper seal
+437,मास्क यानी सफेद रंग,Mask i.e., white color
+438,कैरीकेस में ठीक ढंग से रखना,Place properly in carry case
+439,कन्ट्रोल यूनिट,Control Unit
+440,डिस्पले सेक्शन,Display section
+441,ऑन लैम्प,On lamp
+442,बीजी लैम्प,Busy lamp
+443,बैट्री,Battery
+444,रिजल्ट सेक्शन,Result section
+445,बैलेट सेक्शन,Ballot section
+446,टोटल बटन,Total button
+447,बजर,Buzzer
+448,वीवीपैट को किसी भी दशा में बाहर न निकालें,Do not remove VVPAT under any condition
+449,आराम से हैण्डिल उठाना,Lift the handle gently
+450,उल्टा-सीधा कैरीकेस को नहीं करना,Do not turn the carry case upside down

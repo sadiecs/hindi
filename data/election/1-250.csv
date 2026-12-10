@@ -1,0 +1,251 @@
+Serial,Hindi,English
+001,पीठासीन अधिकारी,Presiding Officer
+002,मतदान अभिकर्ता,Polling Agent
+003,निर्वाचन अभिकर्ता,Election Agent
+004,सेक्टर मजिस्ट्रेट,Sector Magistrate
+005,बूथ लेबल ऑफिसर,Booth Label Officer
+006,रिटर्निंग ऑफिसर,Returning Officer
+007,दिव्यांग मतदाता,Disabled Voter
+008,प्राक्सी मतदाता,Proxy Voter
+009,ए०एस०डी० वोटर,ASD Voter
+010,राहत अभिकर्ता,Relief Agent
+011,मतदान केन्द्र,Polling Center
+012,वोटिंग कम्पार्टमेंट,Voting Compartment
+013,मतदान सामग्री,Polling Materials
+014,ईवीएम,EVM
+015,वीवीपैट,VVPAT
+016,बैटरी,Battery
+017,ब्रास सील,Brass Seal
+018,पिंक पेपर सील,Pink Paper Seal
+019,कैरीकेस,Carry Case
+020,प्लास्टिक शीट,Plastic Sheet
+021,वेबकैम,Webcam
+022,अमिट स्याही,Indelible Ink
+023,स्याही है या नहीं,Ink Verification
+024,मतदाता रजिस्टर 17क,Voter Register 17K
+025,मतपत्रलेखा-17ग,Ballot Account 17G
+026,प्रारूप-1,Format-1
+027,प्रारूप-2,Format-2
+028,प्रारूप-3,Format-3
+029,प्रारूप-7क,Format-7K
+030,प्रारूप-10,Format-10
+031,मॉक पोल,Mock Poll
+032,मॉक पोल प्रमाण-पत्र,Mock Poll Certificate
+033,क्लोज बटन दबाना,Press Close Button
+034,घोषणा पत्र,Declaration Form
+035,टेण्डर वोट,Tender Vote
+036,मतपत्र नमूना,Ballot Sample
+037,चेक लिस्ट,Checklist
+038,चेकमेमो,Check Memo
+039,पीठासीन अधिकारी की डायरी,Presiding Officer’s Diary
+040,प्राप्त कर लें,Collect
+041,कुर्सी,Chair
+042,मेज,Table
+043,पर्याप्त रोशनी,Adequate Lighting
+044,प्रवेश,Entry
+045,निकासी,Exit
+046,प्रवेश द्वार,Entrance
+047,निकासी द्वार,Exit Gate
+048,मतदान केन्द्र का संकेत,Polling Station Indicator
+049,मतदान केन्द्र की सूची,Polling Station List
+050,मतदान केन्द्र का निरीक्षण,Polling Station Inspection
+051,मतदान केन्द्र की व्यवस्था,Polling Station Arrangement
+052,मतदान केन्द्र की सुरक्षा,Polling Station Security
+053,मतदान केन्द्र की निगरानी,Polling Station Monitoring
+054,मतदान केन्द्र की सफाई,Polling Station Cleanliness
+055,मतदान केन्द्र की दूरी,Polling Station Distance
+056,मतदान केन्द्र का रिकॉर्ड,Polling Station Record
+057,मतदान केन्द्र का स्टाफ,Polling Station Staff
+058,मतदान केन्द्र का प्रशिक्षण,Polling Station Training
+059,मतदान केन्द्र का प्रदर्शन,Polling Station Display
+060,मतदान केन्द्र का सर्टिफिकेट,Polling Station Certificate
+061,मतदान केन्द्र का फॉर्म,Polling Station Form
+062,मतदान केन्द्र का प्रारूप,Polling Station Format
+063,मतदान केन्द्र का कोडिंग,Polling Station Coding
+064,मतदान केन्द्र का डाटा,Polling Station Data
+065,मतदान केन्द्र का विश्लेषण,Polling Station Analysis
+066,मतदान केन्द्र का निर्णय,Polling Station Decision
+067,मतदान केन्द्र का आदेश,Polling Station Order
+068,मतदान केन्द्र का निर्देश,Polling Station Instruction
+069,मतदान केन्द्र का परिपत्र,Polling Station Circular
+070,मतदान केन्द्र का नोटिस,Polling Station Notice
+071,मतदान केन्द्र का सूचना बोर्ड,Polling Station Notice Board
+072,मतदान केन्द्र का पोस्टर,Polling Station Poster
+073,मतदान केन्द्र का बैनर,Polling Station Banner
+074,मतदान केन्द्र का फ्लेक्स,Polling Station Flex
+075,मतदान केन्द्र का स्टिकर,Polling Station Sticker
+076,मतदान केन्द्र का टोकन,Polling Station Token
+077,मतदान केन्द्र का बैच,Polling Station Batch
+078,मतदान केन्द्र का स्लिप,Polling Station Slip
+079,मतदान केन्द्र का कार्ड,Polling Station Card
+080,मतदान केन्द्र का बैज,Polling Station Badge
+081,मतदान केन्द्र का यूनिफॉर्म,Polling Station Uniform
+082,मतदान केन्द्र का आईडी,Polling Station ID
+083,मतदान केन्द्र का पास,Polling Station Pass
+084,मतदान केन्द्र का परमिट,Polling Station Permit
+085,मतदान केन्द्र का अनुमति पत्र,Polling Station Permission Letter
+086,मतदान केन्द्र का प्रमाण पत्र,Polling Station Certificate (compliance)
+087,मतदान केन्द्र का सत्यापन,Polling Station Verification
+088,मतदान केन्द्र का निरीक्षण रिपोर्ट,Polling Station Inspection Report
+089,मतदान केन्द्र का प्रशिक्षण रिपोर्ट,Polling Station Training Report
+090,मतदान केन्द्र का उपस्थिति पत्रक,Polling Station Attendance Sheet
+091,मतदान केन्द्र का समय सारणी,Polling Station Timetable
+092,मतदान केन्द्र का कार्य योजना,Polling Station Work Plan
+093,मतदान केन्द्र का चेकलिस्ट,Polling Station Checklist
+094,मतदान केन्द्र का मॉक पोल रिपोर्ट,Polling Station Mock Poll Report
+095,मतदान केन्द्र का क्लोज रिपोर्ट,Polling Station Close Report
+096,मतदान केन्द्र का सीलिंग रिपोर्ट,Polling Station Sealing Report
+097,मतदान केन्द्र का जमा रिपोर्ट,Polling Station Submission Report
+098,मतदान केन्द्र का रिसीविंग रिपोर्ट,Polling Station Receiving Report
+099,मतदान केन्द्र का बैकअप रिपोर्ट,Polling Station Backup Report
+100,मतदान केन्द्र का इमरजेंसी रिपोर्ट,Polling Station Emergency Report
+101,मतदान केन्द्र का शिकायत रिपोर्ट,Polling Station Complaint Report
+102,मतदान केन्द्र का समाधान रिपोर्ट,Polling Station Resolution Report
+103,मतदान केन्द्र का फाइनल रिपोर्ट,Polling Station Final Report
+104,मतदान केन्द्र का निष्कर्ष रिपोर्ट,Polling Station Conclusion Report
+105,मतदान केन्द्र का फीडबैक रिपोर्ट,Polling Station Feedback Report
+106,मतदान केन्द्र का विश्लेषण रिपोर्ट,Polling Station Analysis Report
+107,मतदान केन्द्र का मूल्यांकन रिपोर्ट,Polling Station Evaluation Report
+108,मतदान केन्द्र का पर्यवेक्षण रिपोर्ट,Polling Station Supervision Report
+109,मतदान केन्द्र का नियंत्रण रिपोर्ट,Polling Station Control Report
+110,मतदान केन्द्र का संचालन रिपोर्ट,Polling Station Operation Report
+111,मतदान केन्द्र का निरीक्षण पत्र,Polling Station Inspection Letter
+112,मतदान केन्द्र का आदेश पत्र,Polling Station Order Letter
+113,मतदान केन्द्र का निर्देश पत्र,Polling Station Instruction Letter
+114,मतदान केन्द्र का परिपत्र पत्र,Polling Station Circular Letter
+115,मतदान केन्द्र का नोटिस पत्र,Polling Station Notice Letter
+116,मतदान केन्द्र का सूचना पत्र,Polling Station Information Letter
+117,मतदान केन्द्र का पोस्टर पत्र,Polling Station Poster Letter
+118,मतदान केन्द्र का फ्लेक्स पत्र,Polling Station Flex Letter
+119,मतदान केन्द्र का स्टिकर पत्र,Polling Station Sticker Letter
+120,मतदान केन्द्र का बैज पत्र,Polling Station Badge Letter
+121,मतदान केन्द्र का यूनिफॉर्म पत्र,Polling Station Uniform Letter
+122,प्रचार सामग्री नहीं होना चाहिए,No Campaign Material
+123,मोबाइल लेकर प्रवेश नहीं करेंगे,No Entry with Mobile
+124,मतदाता फोटो परिचय-पत्र,Voter Photo ID
+125,वैध पहचान-पत्र,Valid Identity Card
+126,मतदाता पर्ची,Voter Slip
+127,सूची,List
+128,पहचान हेतु दस्तावेज,Documents for Identification
+129,हस्ताक्षर का मिलान,Signature Matching
+130,हस्ताक्षर का नमूना,Signature Sample
+131,नियुक्ति पत्र,Appointment Letter
+132,सत्यता की जांच,Authenticity Verification
+133,दो भाग होते हैं,Two-Part Form
+134,मोबाइल नंबर,Mobile Number
+135,फोटो परिचय-पत्र,Photo ID
+136,मतदान केन्द्र की विशिष्टियॉ,Booth Specifications
+137,वोटिंग कम्पार्टमेंट हेतु प्लास्टिक शीट,Plastic Sheet for Voting Compartment
+138,वेबकैमरा हो तो मुँह कम्पार्टमेंट की ओर नहीं होना चाहिए,Webcam must not face voting compartment
+139,वोटिंग कम्पार्टमेंट की ओर,Toward voting compartment
+140,ठीक ढंग से लगाना,Fix properly
+141,बटन को आसानी से देख सके,Should easily see the button
+142,वीवीपैट स्क्रीन,VVPAT screen
+143,सीधी रोशनी,Direct light
+144,बल्ब की रोशनी,Bulb light
+145,प्लास्टिक शीट,Plastic sheet
+146,वेबकैम,Webcam
+147,वोटिंग कम्पार्टमेंट की ओर,Toward voting compartment
+148,नहीं होना चाहिए,Should not be
+149,200 मीटर के दायरे में,Within 200 meters
+150,प्रचार सामग्री,Campaign material
+151,फोटो,Photograph
+152,प्रतीक,Symbol
+153,कुर्सी,Chair
+154,मेज,Table
+155,बैठने की व्यवस्था,Seating arrangement
+156,प्रवेश,Entry
+157,निकासी,Exit
+158,विवरण,Details
+159,पुनः जांच करें,Recheck
+160,सामग्री की कमी,Material shortage
+161,सूचित करें,Inform
+162,प्राप्त करें,Receive
+163,मोबाइल नंबर नोट करें,Note mobile number
+164,संचालन न करें,Do not operate
+165,टेस्ट न करें,Do not test
+166,कैरीकेस,Carry case
+167,बाहर न निकालें,Do not remove
+168,लिफाफा,Envelope
+169,पूर्व से भरा,Pre-filled
+170,आतिथ्य स्वीकार न करें,Do not accept hospitality
+171,सतर्क दृष्टि,Vigilant watch
+172,चतुर्थ चरण,Fourth phase
+173,मतदान दिवस पूर्व कार्यवाही,Pre-poll day procedure
+174,उम्मीदवारों की सूची,List of candidates
+175,पहचान हेतु दस्तावेज,Documents for identification
+176,विशिष्टियॉ,Specifications
+177,अधिकारी का विवरण,Officer details
+178,मोबाइल नंबर का विवरण,Mobile number details
+179,निर्वाचन अभिकर्ता की नियुक्ति,Appointment of election agent
+180,विधान सभा मतदाता,Assembly voter
+181,हस्ताक्षर द्वारा,By signature
+182,अवमुक्ति अभिकर्ता,Relief agent
+183,एक समय में एक व्यक्ति,One person at a time
+184,फोटो परिचय-पत्र,Photo ID card
+185,मोबाइल लेकर प्रवेश नहीं,No entry with mobile
+186,प्रारूप-10 की जांच,Check of Format-10
+187,स्टेशनरी प्राप्त,Receive stationery
+188,हस्ताक्षर का मिलान,Match signature
+189,मतदाता अपने पसंद के उम्मीदवार के चिन्ह,Voter’s preferred candidate symbol
+190,मतदान अभिकर्ता की नियुक्ति,Appointment of polling agent
+191,मतदान केन्द्र की सूची,Polling station list
+192,वोटिंग मशीन सेटअप,Voting machine setup
+193,वाहन पार्किंग,Vehicle parking
+194,पर्यवेक्षक,Observer
+195,वीआरएस,Voter Registration System
+196,नामांकन पत्र,Nomination Paper
+197,मतदाता अधिसूचना,Voter Notification
+198,मतदान स्थल पर सहायता,Assistance at polling place
+199,मतदान के समय,Voting hours
+200,मतदान निर्देश,Voting Instructions
+201,मतदान के दौरान सहायता,Assistance during voting
+202,मतदान संबंधी शिकायत,Voting-related complaint
+203,मतादन का रिकॉर्ड, voting record
+204,चुनावी पदाधिकारी,Election Official
+205,मतपत्र की गिनती,Counting of votes
+206,मतगणना केंद्र,Counting center
+207,मतगणना दिवस,Counting day
+208,मतगणना परिणाम,Counting result
+209,प्रत्याशियों की सूची,List of candidates
+210,मतदाताओं की सूची,Voters list
+211,उपस्थिति सूची,Attendance list
+212,दस्तावेज सत्यापन,Document verification
+213,सुरक्षा गार्ड,Security guard
+214,आपातकालीन सेवा,Emergency service
+215,बिजली आपूर्ति,Power supply
+216,बैकअप बैटरी,Backup battery
+217,प्राविधिक सहायता,Technical support
+218,सामान की जाँच,Material inspection
+219,शेड्यूलेड वितरण,Scheduled distribution
+220,अभिलेखागार,Archive
+221,रिपोर्टिंग लाइन,Reporting line
+222,संपर्क जानकारी,Contact information
+223,आपूर्ति सूची,Supply list
+224,पुनरावर्ती निरीक्षण,Recurrent inspection
+225,मानक संचालन प्रक्रिया,Standard Operating Procedure
+226,निर्देशिका,Directory
+227,प्रशिक्षण सामग्री,Training material
+228,प्रशिक्षक,Trainer
+229,सहभागी,Participant
+230,समीक्षा सत्र,Review session
+231,अंतिम सत्यापन,Final verification
+232,प्रमाणन,Certification
+233,दस्तावेजीकरण,Documentation
+234,डेटा प्रविष्टि,Data entry
+235,त्रुटि रिपोर्टिंग,Error reporting
+236,सुधारात्मक कार्रवाई,Corrective action
+237,अनुपालन रिपोर्ट,Compliance report
+238,निरीक्षण तालिका,Inspection schedule
+239,रोल-कालम,Role column
+240,कर्तव्य सूची,Duty roster
+241,पहचना पट्टिका,Identification plaque
+242,बैकअप प्रक्रिया,Backup procedure
+243,पंजीकरण प्रमाणपत्र,Registration certificate
+244,मतदान नियमावली,Voting regulations
+245,संचार व्यवस्था,Communication arrangement
+246,सूचना प्रसारण,Information broadcast
+247,गुप्त मतदान,Secret ballot
+248,निरीक्षण अधिकारी,Inspection officer
+249,समय पर रिपोर्टिंग,Timely reporting
+250,सत्यापन प्रक्रिया,Verification process

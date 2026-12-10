@@ -1,0 +1,252 @@
+Serial,Hindi,English
+500,चयन त्रुटि,Selection error
+501,मतदाता सूची अद्यतन,Voter list update
+502,अभिलेख सत्यापन,Record verification
+503,मतदान केंद्र समन्वय,Polling station coordination
+504,समय-निर्धारण,Time scheduling
+505,प्रवेश नियंत्रण,Entry control
+506,मतदाता मार्गदर्शन,Voter guidance
+507,सतर्कता सूचकांक,Vigilance index
+508,मतदान सामग्री वितरण,Distribution of polling materials
+509,वितरण रसीद,Distribution receipt
+510,परिवहन लॉग,Transport log
+511,ड्राइवर अनुमति,Driver authorization
+512,सुरक्षा चेक Security check,Security check
+513,बिजली आपूर्ति सत्यापन,Power supply verification
+514,रिप्लेसमेंट बैटरी,Replacement battery
+515,इलेक्ट्रॉनिक जाँच,Electronic inspection
+516,समूह प्रशिक्षण,Batch training
+517,भूमिका चयन,Role assignment
+518,तालमेल बैठक,Coordination meeting
+519,संचार प्रोटोकॉल,Communication protocol
+520,आकस्मिक योजना,Contingency plan
+521,प्राथमिक सहायता,First aid
+522,आपातकालीन संपर्क,Emergency contact
+523,सैनिटेशन किट,Sanitation kit
+524,विभागीय निर्देश,Departmental instruction
+525,स्थानीय संपर्क,Local contact
+526,वोटर सहायता स्टेशन,Voter assistance station
+527,क्यू मैनेजर,Queue manager
+528,पोलिंग स्ट्रिप,Polling strip
+529,नियम उल्लंघन रिपोर्ट,Rule violation report
+530,न्यूनतम स्टाफिंग,Minimum staffing
+531,वैकल्पिक स्टाफ,Alternate staff
+532,रिले ड्यूटी,Relief duty
+533,प्रवेश सूची,Entry register
+534,मतदाता प्रतिक्रिया,Voter feedback
+535,निरीक्षण चेकलिस्ट,Inspection checklist
+536,स्रोत सूची,Source list
+537,उपकरण सत्यापन,Equipment verification
+538,प्रमाणित पैच,Sealed patch
+539,लॉग-बुक,Log book
+540,डायरी प्रविष्टि,Diary entry
+541,संदेश प्रेषण,Message dispatch
+542,टेस्ट रिपोर्ट,Test report
+543,रिपेयर अनुरोध,Repair request
+544,तकनीकी रूटीन,Technical routine
+545,साक्ष्य फ़ाइल,Evidence file
+546,फीडबैक फ़ॉर्म,Feedback form
+547,अनुफोलो-अप रिपोर्ट,Follow-up report
+548,नियुक्ति सत्यापन,Appointment verification
+549,आवेदन पत्र,Application form
+550,उप-आयोग रिपोर्ट,Sub-commission report
+551,रद्दीकरण नोटिस,Cancellation notice
+552,समायोजन वाउचर,Adjustment voucher
+553,वित्त प्रपत्र,Finance form
+554,अनुदान अनुरोध,Grant request
+555,खर्च रसीद,Expense receipt
+556,भत्ता निर्देश,Allowance instruction
+557,परिवहन भत्ता,Travel allowance
+558,भुगतान रिकॉर्ड,Payment record
+559,वाणिज्यिक कर सूचना,Taxation notice
+560,लेखा निरीक्षण,Audit inspection
+561,वित्तीय समर्,Financial summary
+562,बही खाता,Ledger account
+563,भंडारण सूची,Inventory list
+564,सामग्री पहचान,Material identification
+565,वस्तु ट्रैकिंग,Item tracking
+566,भंडारण निर्देश,Storage instructions
+567,निगरानी घड़ी,Monitoring round
+568,रक्षा प्रकाशन,Security bulletin
+569,सीमांकन पट्टी,Boundary tape
+570,भीड़ नियंत्रण, Crowd control
+571,सार्वजनिक सूचना,Public notice
+572,जन संपर्क,Public liaison
+573,वार्ड कार्यसमिति,Ward committee
+574,स्थानीय प्रशासन,Local administration
+575,पुलिस समन्वय,Police coordination
+576,सं पदाधिकारी,Field officer
+577,जिला समन्वय,District coordination
+578,क्षेत्र रिपोर्ट,Area report
+579,उप-क्षेत्र निरीक्षक,Sub-area inspector
+580,स्टाफ रोटेशन,Staff rotation
+581,विवरणिका,Manual
+582,प्रवेश पद्धति,Entry procedure
+583,निकास पद्धति,Exit procedure
+584,अंतरिम रिपोर्ट,Interim report
+585,अवधि विस्तार,Extension of period
+586,समाप्ति कार्यक्रम,Closing schedule
+587,विधिक अनुपालन,Legal compliance
+588,विधिक परामर्श,Legal counsel
+589,आदेश पालन,Order adherence
+590,न्यायिक निर्देश,Judicial instruction
+591,रिटर्निंग नोट,Returning note
+592,मतगणना पूर्व तैयारी,Pre-count preparation
+593,काउंटिंग टेबल,Counting table
+594,गिनती उपकरण,Counting equipment
+595,गिनती पर्यवेक्षक,Counting supervisor
+596,गणना निरीक्षण,Count inspection
+597,गिनती रिपोर्ट,Counting report
+598,मतगणना सुरक्षा,Counting security
+599,सूची अद्यतन रिपोर्ट,List update report
+600,इंजीनियर सहायता,Engineer support
+601,आईटी निगरानी,IT monitoring
+602,डिजिटल लॉग,Digital log
+603,डेटा बैकअप,Data backup
+604,सिस्टम पुनर्स्थापना,System restore
+605,सॉफ्टवेयर संस्करण,Software version
+606,हार्डवेयर प्रदर्शन,Hardware performance
+607,नेटवर्क सत्यापन,Network verification
+608,सिस्टम सत्यापन,System verification
+609,लॉगिन क्रेडेंशियल,Login credentials
+610,प्रवेश नियंत्रण सूची,Access control list
+611,डेटा गोपनीयता,Data privacy
+612,रोल-बेस्ड एक्सेस,Role-based access
+613,इलेक्ट्रॉनिक साक्ष्य,Electronic evidence
+614,सिस्टम अपटाइम,System uptime
+615,समय समन्वय,Time synchronization
+616,कंसोल रिपोर्ट,Console report
+617,सिग्नल लॉग,Signal log
+618,डेटा ट्रांसफर रिकॉर्ड,Data transfer record
+619,कन्ट्रोल यूनिट नियंत्रक,Control unit controller
+620,मतदाता प्रतिक्रिया प्रणाली,Voter response system
+621,टेस्टिंग प्रोटोकॉल,Testing protocol
+622,वॉल्टेज निगरानी,Voltage monitoring
+623,इलेक्ट्रॉनिक वारंटी,Electronic warranty
+624,डिवाइस इन्वेंटरी,Device inventory
+625,रखरखाव शेड्यूल,Maintenance schedule
+626,प्री-पॉल किट,Pre-poll kit
+627,पोस्ट-पॉल किट,Post-poll kit
+628,कंट्रोल रूम,Control room
+629,आपातकालीन रूम,Emergency room
+630,समन्वय केंद्र,Coordination center
+631,रूट प्लान,Route plan
+632,एस्कॉर्ट अधिकारी,Escort officer
+633,डिलीवरी ट्रैकिंग,Delivery tracking
+634,प्राप्ति पुष्टिकरण,Receipt confirmation
+635,प्रत्याशी प्रचार चेकलिस्ट पत्र प्रमाण पत्र,Candidate Campaign Checklist Letter Certificate
+636,प्रत्याशी प्रचार मॉक पोल पत्र प्रमाण पत्र,Candidate Campaign Mock Poll Letter Certificate
+637,प्रत्याशी प्रचार क्लोज पत्र प्रमाण पत्र,Candidate Campaign Close Letter Certificate
+638,प्रत्याशी प्रचार सीलिंग पत्र प्रमाण पत्र,Candidate Campaign Sealing Letter Certificate
+639,प्रत्याशी प्रचार जमा पत्र प्रमाण पत्र,Candidate Campaign Submission Letter Certificate
+640,प्रत्याशी प्रचार रिसीविंग पत्र प्रमाण पत्र,Candidate Campaign Receiving Letter Certificate
+641,प्रत्याशी प्रचार बैकअप पत्र प्रमाण पत्र,Candidate Campaign Backup Letter Certificate
+642,प्रत्याशी प्रचार इमरजेंसी पत्र प्रमाण पत्र,Candidate Campaign Emergency Letter Certificate
+643,प्रत्याशी प्रचार शिकायत पत्र प्रमाण पत्र,Candidate Campaign Complaint Letter Certificate
+644,प्रत्याशी प्रचार समाधान पत्र प्रमाण पत्र,Candidate Campaign Resolution Letter Certificate
+645,प्रत्याशी प्रचार फाइनल पत्र प्रमाण पत्र,Candidate Campaign Final Letter Certificate
+646,प्रत्याशी प्रचार निष्कर्ष पत्र प्रमाण पत्र,Candidate Campaign Conclusion Letter Certificate
+647,प्रत्याशी प्रचार फीडबैक पत्र प्रमाण पत्र,Candidate Campaign Feedback Letter Certificate
+648,प्रत्याशी प्रचार विश्लेषण पत्र प्रमाण पत्र,Candidate Campaign Analysis Letter Certificate
+649,प्रत्याशी प्रचार मूल्यांकन पत्र प्रमाण पत्र,Candidate Campaign Evaluation Letter Certificate
+650,प्रत्याशी प्रचार पर्यवेक्षण पत्र प्रमाण पत्र,Candidate Campaign Supervision Letter Certificate
+651,प्रत्याशी प्रचार नियंत्रण पत्र प्रमाण पत्र,Candidate Campaign Control Letter Certificate
+652,प्रत्याशी प्रचार संचालन पत्र प्रमाण पत्र,Candidate Campaign Operation Letter Certificate
+653,प्रत्याशी प्रचार निरीक्षण रिपोर्ट प्रमाण पत्र,Candidate Campaign Inspection Report Certificate
+654,प्रत्याशी प्रचार आदेश रिपोर्ट प्रमाण पत्र,Candidate Campaign Order Report Certificate
+655,प्रत्याशी प्रचार निर्देश रिपोर्ट प्रमाण पत्र,Candidate Campaign Instruction Report Certificate
+656,प्रत्याशी प्रचार परिपत्र रिपोर्ट प्रमाण पत्र,Candidate Campaign Circular Report Certificate
+657,प्रत्याशी प्रचार नोटिस रिपोर्ट प्रमाण पत्र,Candidate Campaign Notice Report Certificate
+658,प्रत्याशी प्रचार सूचना रिपोर्ट प्रमाण पत्र,Candidate Campaign Information Report Certificate
+659,प्रत्याशी प्रचार पोस्टर रिपोर्ट प्रमाण पत्र,Candidate Campaign Poster Report Certificate
+660,प्रत्याशी प्रचार फ्लेक्स रिपोर्ट प्रमाण पत्र,Candidate Campaign Flex Report Certificate
+661,प्रत्याशी प्रचार स्टिकर रिपोर्ट प्रमाण पत्र,Candidate Campaign Sticker Report Certificate
+662,प्रत्याशी प्रचार बैज रिपोर्ट प्रमाण पत्र,Candidate Campaign Badge Report Certificate
+663,प्रत्याशी प्रचार यूनिफॉर्म रिपोर्ट प्रमाण पत्र,Candidate Campaign Uniform Report Certificate
+664,प्रत्याशी प्रचार आईडी रिपोर्ट प्रमाण पत्र,Candidate Campaign ID Report Certificate
+665,प्रत्याशी प्रचार पास रिपोर्ट प्रमाण पत्र,Candidate Campaign Pass Report Certificate
+666,प्रत्याशी प्रचार परमिट रिपोर्ट प्रमाण पत्र,Candidate Campaign Permit Report Certificate
+667,प्रत्याशी प्रचार अनुमति रिपोर्ट प्रमाण पत्र,Candidate Campaign Permission Report Certificate
+668,प्रत्याशी प्रचार सत्यापन रिपोर्ट प्रमाण पत्र,Candidate Campaign Verification Report Certificate
+669,प्रत्याशी प्रचार प्रशिक्षण रिपोर्ट प्रमाण पत्र,Candidate Campaign Training Report Certificate
+670,प्रत्याशी प्रचार उपस्थिति रिपोर्ट प्रमाण पत्र,Candidate Campaign Attendance Report Certificate
+671,प्रत्याशी प्रचार समय सारणी रिपोर्ट प्रमाण पत्र,Candidate Campaign Timetable Report Certificate
+672,प्रत्याशी प्रचार कार्य योजना रिपोर्ट प्रमाण पत्र,Candidate Campaign Work Plan Report Certificate
+673,प्रत्याशी प्रचार चेकलिस्ट रिपोर्ट प्रमाण पत्र,Candidate Campaign Checklist Report Certificate
+674,प्रत्याशी प्रचार मॉक पोल रिपोर्ट प्रमाण पत्र,Candidate Campaign Mock Poll Report Certificate
+675,प्रत्याशी प्रचार क्लोज रिपोर्ट प्रमाण पत्र,Candidate Campaign Close Report Certificate
+676,प्रत्याशी प्रचार सीलिंग रिपोर्ट प्रमाण पत्र,Candidate Campaign Sealing Report Certificate
+677,प्रत्याशी प्रचार जमा रिपोर्ट प्रमाण पत्र,Candidate Campaign Submission Report Certificate
+678,प्रत्याशी प्रचार रिसीविंग रिपोर्ट प्रमाण पत्र,Candidate Campaign Receiving Report Certificate
+679,प्रत्याशी प्रचार बैकअप रिपोर्ट प्रमाण पत्र,Candidate Campaign Backup Report Certificate
+680,प्रत्याशी प्रचार इमरजेंसी रिपोर्ट प्रमाण पत्र,Candidate Campaign Emergency Report Certificate
+681,प्रत्याशी प्रचार शिकायत रिपोर्ट प्रमाण पत्र,Candidate Campaign Complaint Report Certificate
+682,प्रत्याशी प्रचार समाधान रिपोर्ट प्रमाण पत्र,Candidate Campaign Resolution Report Certificate
+683,प्रत्याशी प्रचार फाइनल रिपोर्ट प्रमाण पत्र,Candidate Campaign Final Report Certificate
+684,प्रत्याशी प्रचार निष्कर्ष रिपोर्ट प्रमाण पत्र,Candidate Campaign Conclusion Report Certificate
+685,प्रत्याशी प्रचार फीडबैक रिपोर्ट प्रमाण पत्र,Candidate Campaign Feedback Report Certificate
+686,प्रत्याशी प्रचार विश्लेषण रिपोर्ट प्रमाण पत्र,Candidate Campaign Analysis Report Certificate
+687,प्रत्याशी प्रचार मूल्यांकन रिपोर्ट प्रमाण पत्र,Candidate Campaign Evaluation Report Certificate
+688,प्रत्याशी प्रचार पर्यवेक्षण रिपोर्ट प्रमाण पत्र,Candidate Campaign Supervision Report Certificate
+689,प्रत्याशी प्रचार नियंत्रण रिपोर्ट प्रमाण पत्र,Candidate Campaign Control Report Certificate
+690,प्रत्याशी प्रचार संचालन रिपोर्ट प्रमाण पत्र,Candidate Campaign Operation Report Certificate
+691,प्रत्याशी प्रचार निरीक्षण दस्तावेज,Candidate Campaign Inspection Document
+692,प्रत्याशी प्रचार आदेश दस्तावेज,Candidate Campaign Order Document
+693,प्रत्याशी प्रचार निर्देश दस्तावेज,Candidate Campaign Instruction Document
+694,प्रत्याशी प्रचार परिपत्र दस्तावेज,Candidate Campaign Circular Document
+695,प्रत्याशी प्रचार नोटिस दस्तावेज,Candidate Campaign Notice Document
+696,प्रत्याशी प्रचार सूचना दस्तावेज,Candidate Campaign Information Document
+697,प्रत्याशी प्रचार पोस्टर दस्तावेज,Candidate Campaign Poster Document
+698,प्रत्याशी प्रचार फ्लेक्स दस्तावेज,Candidate Campaign Flex Document
+699,प्रत्याशी प्रचार स्टिकर दस्तावेज,Candidate Campaign Sticker Document
+700,प्रत्याशी प्रचार बैज दस्तावेज,Candidate Campaign Badge Document
+701,प्रत्याशी प्रचार यूनिफॉर्म दस्तावेज,Candidate Campaign Uniform Document
+702,प्रत्याशी प्रचार आईडी दस्तावेज,Candidate Campaign ID Document
+703,प्रत्याशी प्रचार पास दस्तावेज,Candidate Campaign Pass Document
+704,प्रत्याशी प्रचार परमिट दस्तावेज,Candidate Campaign Permit Document
+705,प्रत्याशी प्रचार अनुमति दस्तावेज,Candidate Campaign Permission Document
+706,प्रत्याशी प्रचार सत्यापन दस्तावेज,Candidate Campaign Verification Document
+707,प्रत्याशी प्रचार प्रशिक्षण दस्तावेज,Candidate Campaign Training Document
+708,प्रत्याशी प्रचार उपस्थिति दस्तावेज,Candidate Campaign Attendance Document
+709,प्रत्याशी प्रचार समय सारणी दस्तावेज,Candidate Campaign Timetable Document
+710,प्रत्याशी प्रचार कार्य योजना दस्तावेज,Candidate Campaign Work Plan Document
+711,प्रत्याशी प्रचार चेकलिस्ट दस्तावेज,Candidate Campaign Checklist Document
+712,प्रत्याशी प्रचार मॉक पोल दस्तावेज,Candidate Campaign Mock Poll Document
+713,प्रत्याशी प्रचार क्लोज दस्तावेज,Candidate Campaign Close Document
+714,प्रत्याशी प्रचार सीलिंग दस्तावेज,Candidate Campaign Sealing Document
+715,प्रत्याशी प्रचार जमा दस्तावेज,Candidate Campaign Submission Document
+716,प्रत्याशी प्रचार रिसीविंग दस्तावेज,Candidate Campaign Receiving Document
+717,प्रत्याशी प्रचार बैकअप दस्तावेज,Candidate Campaign Backup Document
+718,प्रत्याशी प्रचार इमरजेंसी दस्तावेज,Candidate Campaign Emergency Document
+719,प्रत्याशी प्रचार शिकायत दस्तावेज,Candidate Campaign Complaint Document
+720,प्रत्याशी प्रचार समाधान दस्तावेज,Candidate Campaign Resolution Document
+721,प्रत्याशी प्रचार फाइनल दस्तावेज,Candidate Campaign Final Document
+722,प्रत्याशी प्रचार निष्कर्ष दस्तावेज,Candidate Campaign Conclusion Document
+723,प्रत्याशी प्रचार फीडबैक दस्तावेज,Candidate Campaign Feedback Document
+724,प्रत्याशी प्रचार विश्लेषण दस्तावेज,Candidate Campaign Analysis Document
+725,प्रत्याशी प्रचार मूल्यांकन दस्तावेज,Candidate Campaign Evaluation Document
+726,प्रत्याशी प्रचार पर्यवेक्षण दस्तावेज,Candidate Campaign Supervision Document
+727,प्रत्याशी प्रचार नियंत्रण दस्तावेज,Candidate Campaign Control Document
+728,प्रत्याशी प्रचार संचालन दस्तावेज,Candidate Campaign Operation Document
+729,प्रत्याशी प्रचार रिपोर्ट दस्तावेज,Candidate Campaign Report Document
+730,प्रत्याशी प्रचार प्रमाण दस्तावेज,Candidate Campaign Certificate Document
+731,प्रत्याशी प्रचार फॉर्म दस्तावेज,Candidate Campaign Form Document
+732,प्रत्याशी प्रचार प्रारूप दस्तावेज,Candidate Campaign Format Document
+733,प्रत्याशी प्रचार कोडिंग दस्तावेज,Candidate Campaign Coding Document
+734,प्रत्याशी प्रचार डाटा दस्तावेज,Candidate Campaign Data Document
+735,प्रत्याशी प्रचार विश्लेषण डेटा,Candidate Campaign Analysis Data
+736,प्रत्याशी प्रचार मूल्यांकन डेटा,Candidate Campaign Evaluation Data
+737,प्रत्याशी प्रचार निष्कर्ष डेटा,Candidate Campaign Conclusion Data
+738,प्रत्याशी प्रचार फीडबैक डेटा,Candidate Campaign Feedback Data
+739,प्रत्याशी प्रचार नियंत्रण डेटा,Candidate Campaign Control Data
+740,प्रत्याशी प्रचार संचालन डेटा,Candidate Campaign Operation Data
+741,प्रत्याशी प्रचार सत्यापन डेटा,Candidate Campaign Verification Data
+742,प्रत्याशी प्रचार प्रशिक्षण डेटा,Candidate Campaign Training Data
+743,प्रत्याशी प्रचार उपस्थिति डेटा,Candidate Campaign Attendance Data
+744,प्रत्याशी प्रचार समय सारणी डेटा,Candidate Campaign Timetable Data
+745,प्रत्याशी प्रचार कार्य योजना डेटा,Candidate Campaign Work Plan Data
+746,प्रत्याशी प्रचार चेकलिस्ट डेटा,Candidate Campaign Checklist Data
+747,प्रत्याशी प्रचार मॉक पोल डेटा,Candidate Campaign Mock Poll Data
+748,प्रत्याशी प्रचार क्लोज डेटा,Candidate Campaign Close Data
+749,प्रत्याशी प्रचार सीलिंग डेटा,Candidate Campaign Sealing Data
+750,प्रत्याशी प्रचार जमा डेटा,Candidate Campaign Submission Data

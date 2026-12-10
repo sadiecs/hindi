@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Hindi Abhyas – spelling and grammar practice</title>
+<meta name="claude:search" content="A Hindi spelling and grammar practice app built from an election and EVM terminology word list. Five drills: pick the correct spelling, type from English, spot the misspelt word, fill the missing grammar word, and arrange words in order. Tracks weak words and shows them more often. Similar to a flashcard or vocabulary quiz.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Mukta:wght@400;600&family=Tiro+Devanagari+Hindi&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#eef2f7;--card:#fbfcfe;--ink:#1b2340;--mute:#5b6480;--line:#c9d2e3;--acc:#c46f00;--accbg:#fdf0d9;--ok:#1d7a4a;--okbg:#dff3e6;--bad:#b3261e;--badbg:#fbe3e0;--ruled:#d7dff0;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--paper:#121830;--card:#1a2142;--ink:#e8ecfa;--mute:#98a2c4;--line:#323c66;--acc:#f0a53a;--accbg:#3a2c12;--ok:#5fd38d;--okbg:#17372a;--bad:#ff8f86;--badbg:#401c1a;--ruled:#252e55}}
+:root[data-theme="dark"]{--paper:#121830;--card:#1a2142;--ink:#e8ecfa;--mute:#98a2c4;--line:#323c66;--acc:#f0a53a;--accbg:#3a2c12;--ok:#5fd38d;--okbg:#17372a;--bad:#ff8f86;--badbg:#401c1a;--ruled:#252e55}
+*{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 16px/1.5 Mukta,system-ui,sans-serif}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--paper);z-index:10}
+main{max-width:660px;margin:0 auto;padding:18px 16px 60px}
+h1{font:400 30px/1.2 "Tiro Devanagari Hindi","Noto Serif Devanagari","Kohinoor Devanagari","Nirmala UI",Mangal,serif;margin:4px 0 2px}
+.sub{color:var(--mute);margin:0 0 14px}
+.hi{font-family:"Tiro Devanagari Hindi","Noto Serif Devanagari","Kohinoor Devanagari","Nirmala UI",Mangal,serif}
+.tabs{display:flex;gap:6px;overflow-x:auto;padding-bottom:6px}
+.tabs button{flex:0 0 auto;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:7px 14px;font:600 14px Mukta,sans-serif;cursor:pointer}
+.tabs button[aria-selected="true"]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.bar{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;margin:12px 0;color:var(--mute);font-size:14px}
+select{font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:8px;padding:4px 8px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px 20px;background-image:repeating-linear-gradient(transparent 0 35px,var(--ruled) 35px 36px);background-position:0 12px}
+.task{color:var(--mute);font-size:14px;margin:0 0 6px;background:var(--card);display:inline-block;padding:0 4px}
+.prompt{font-size:26px;line-height:1.3;margin:2px 0 16px;background:var(--card);display:inline-block;padding:2px 6px;border-radius:6px}
+.big{font-size:32px;line-height:1.5}
+.opts{display:grid;gap:10px}
+.opt,.chip,.tok{font:400 22px "Tiro Devanagari Hindi","Noto Serif Devanagari","Kohinoor Devanagari","Nirmala UI",Mangal,serif;color:var(--ink);background:var(--card);border:1.5px solid var(--line);border-radius:10px;padding:10px 14px;text-align:left;cursor:pointer}
+.opt:hover,.chip:hover,.tok:hover{border-color:var(--acc)}
+.opt.ok,.tok.ok{background:var(--okbg);border-color:var(--ok)}
+.opt.sel{background:var(--accbg);border-color:var(--acc)}
+.opt.no,.tok.no{background:var(--badbg);border-color:var(--bad)}
+.toks,.chips,.ans{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}
+.ans{min-height:52px;border:1.5px dashed var(--line);border-radius:10px;padding:6px;background:var(--card)}
+input[type=text]{width:100%;font:400 26px "Tiro Devanagari Hindi","Noto Serif Devanagari","Kohinoor Devanagari","Nirmala UI",Mangal,serif;color:var(--ink);background:var(--card);border:1.5px solid var(--line);border-radius:10px;padding:10px 12px}
+input:focus,button:focus-visible,select:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.row{display:flex;gap:10px;margin-top:14px;flex-wrap:wrap}
+.btn{font:600 15px Mukta,sans-serif;border-radius:10px;padding:9px 18px;border:1.5px solid var(--ink);background:var(--ink);color:var(--paper);cursor:pointer}
+.btn.alt{background:var(--card);color:var(--ink)}
+.fb{margin-top:14px;padding:10px 14px;border-radius:10px;background:var(--card);border:1.5px solid var(--line)}
+.fb.ok{border-color:var(--ok);background:var(--okbg)}.fb.no{border-color:var(--bad);background:var(--badbg)}
+.fb b{font-weight:600}.fb .hi{font-size:22px}
+.x{color:var(--bad);text-decoration:underline wavy}
+.blank{display:inline-block;min-width:54px;border-bottom:3px solid var(--acc);margin:0 4px}
+details{margin-top:22px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 16px}
+summary{cursor:pointer;font-weight:600}
+table{width:100%;border-collapse:collapse;margin-top:8px}td,th{text-align:left;padding:4px 6px;border-bottom:1px solid var(--line);font-weight:400}
+.sr{position:absolute;left:-9999px}
+</style>
+</head>
+<body>
+<main>
+<h1 class="hi">हिंदी अभ्यास</h1>
+<p class="sub">Spelling and grammar drills from your word list. Words you miss come back more often.</p>
+<div class="tabs" role="tablist" id="tabs"></div>
+<div class="bar">
+<label>Word set <select id="set"></select></label>
+<label>Show <select id="scope"><option value="all">words and phrases</option><option value="w">single words</option><option value="p">phrases only</option></select></label>
+<span id="score"></span>
+</div>
+<p class="sub" id="how"></p>
+<section class="card" id="card" aria-live="polite"></section>
+<details><summary>Words to revisit</summary><div id="weak"></div><div class="row"><button class="btn alt" id="reset">Clear my progress</button></div></details>
+</main>
+<script>
+const DATA=__DATA__;
+const D=DATA.map((x,i)=>({i,h:x[0],e:x[1],g:x[2]||[],t:x[0].split(" ")}));
+const SETS=[...new Set(D.flatMap(d=>d.g))].sort();const lab=s=>{s=s.replace(/[-_]+/g," ");return s[0].toUpperCase()+s.slice(1)};
+const DEV=/[\u0900-\u097F]/;
+const MODES=[["guided","Guided: choose, then write"],["pick","Pick the spelling"],["type","Type it"],["spot","Spot the error"],["cloze","Fill the gap"],["order","Word order"],["test","Spelling test"]];
+const GROUPS=[["का","की","के"],["में","से","पर","को","तक"],["और","एवं","व","या"],["है","हैं","होगा"],["द्वारा","हेतु","लिए"]];
+const RULE={0:"का goes with a masculine singular noun, की with a feminine noun, and के with a masculine plural or a noun followed by another postposition.",1:"में means in, से means from or by, पर means on or at, को means to, and तक means until.",2:"और, एवं and व all mean and. या means or.",3:"है goes with a singular subject and हैं with a plural one.",4:"द्वारा means by, and हेतु or के लिए mean for the purpose of."};
+const SUBS=[["ि","ी"],["ी","ि"],["ु","ू"],["ू","ु"],["ं","ँ"],["ँ","ं"],["े","ै"],["ै","े"],["ो","ौ"],["ौ","ो"],["श","ष"],["ष","श"],["स","श"],["न","ण"],["ण","न"],["ब","व"],["व","ब"],["ड","ढ"],["त","ट"],["ट","त"],["ा",""]];
+let T=null,mode="guided",scope="all",setf="all",S={},last=-1,cur=null,streak=0,seen=0,hit=0;
+try{S=JSON.parse(localStorage.getItem("hv2")||"{}")}catch(e){S={}}
+const save=()=>{try{localStorage.setItem("hv2",JSON.stringify(S))}catch(e){}};
+const $=id=>document.getElementById(id);
+const rnd=n=>Math.floor(Math.random()*n);
+const shuf=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=rnd(i+1);[a[i],a[j]]=[a[j],a[i]]}return a};
+const nf=s=>s.normalize("NFC").replace(/\s+/g," ").trim();
+const esc=s=>s.replace(/[&<>]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;"}[c]));
+function variants(s){const out=new Set();for(const [a,b] of SUBS){let p=-1;while((p=s.indexOf(a,p+1))>=0){const v=s.slice(0,p)+b+s.slice(p+a.length);if(v&&v!==s)out.add(v)}}return [...out]}
+const pool=()=>D.filter(d=>(setf==="all"||d.g.includes(setf))&&(scope==="all"||(scope==="w"?d.t.length===1:d.t.length>1)));
+function weight(d){const s=S[d.h]||{r:0,w:0};return 1+4*s.w/(s.r+s.w+1)+(s.r+s.w===0?1:0)}
+function pick(f){const p=pool().filter(d=>d.i!==last&&DEV.test(d.h)&&(!f||f(d)));if(!p.length)return null;const ws=p.map(weight);let r=Math.random()*ws.reduce((a,b)=>a+b,0);for(let k=0;k<p.length;k++){r-=ws[k];if(r<=0)return p[k]}return p[p.length-1]}
+function record(d,ok){const s=S[d.h]||(S[d.h]={r:0,w:0});ok?s.r++:s.w++;if(T)T.log.push({d,ok});seen++;if(ok){hit++;streak++}else streak=0;save();stats()}
+function stats(){$("score").textContent=seen?`This session: ${hit}/${seen} correct, streak ${streak}`:`${D.length} entries loaded`;
+const w=D.filter(d=>S[d.h]&&S[d.h].w>0).sort((a,b)=>S[b.h].w-S[a.h].w).slice(0,10);
+$("weak").innerHTML=w.length?"<table>"+w.map(d=>`<tr><td class="hi">${esc(d.h)}</td><td>${esc(d.e)}</td><td>missed ${S[d.h].w}×</td></tr>`).join("")+"</table>":"<p>Nothing yet. Missed items will appear here.</p>"}
+function listen(t){try{const u=new SpeechSynthesisUtterance(t);u.lang="hi-IN";speechSynthesis.cancel();speechSynthesis.speak(u)}catch(e){}}
+function head(task,promptHtml,big){return `<p class="task">${task}</p><br><div class="prompt ${big?"hi big":""}">${promptHtml}</div>`}
+function feedback(ok,d,extra){const el=$("fb");el.className="fb "+(ok?"ok":"no");el.innerHTML=`<b>${ok?"Correct.":"Not quite."}</b> <span class="hi">${esc(d.h)}</span>${d.e?` means “${esc(d.e)}”`:""}. ${extra||""}<div class="row"><button class="btn" id="next">Next</button><button class="btn alt" id="hear">Listen</button></div>`;$("next").onclick=render;$("hear").onclick=()=>listen(d.h);$("next").focus()}
+const HOW={guided:"Step 1: choose the correct spelling. Step 2: write the spelling you chose. Then press Check to see the result, and Next for a new word.",pick:"Read the English meaning and tap the correct Hindi spelling. You see the result at once.",type:"Read the English meaning, write the Hindi word, then press Check.",spot:"One word in the phrase is spelt wrongly. Tap that word.",cloze:"Tap the word that fits the gap in the phrase.",order:"Tap the words in the right order, then press Check.",test:"20 questions, no hints. Your score and the words to review appear at the end."};
+const R={
+guided(){const d=pick(x=>variants(x.h).length>=2);if(!d)return none();cur=d;const o=shuf([d.h,...shuf(variants(d.h)).slice(0,3)]);let ch=null,done=0;
+$("card").innerHTML=head("Step 1 of 2: choose the correct spelling",esc(d.e))+`<div class="opts">${o.map(t=>`<button class="opt hi">${esc(t)}</button>`).join("")}</div><div id="s2"></div><div id="fb"></div>`;
+const bs=document.querySelectorAll(".opt");
+bs.forEach(b=>b.onclick=()=>{if(done)return;ch=b.textContent;bs.forEach(x=>x.classList.toggle("sel",x===b));
+if(!$("inp")){$("s2").innerHTML=`<p class="task">Step 2 of 2: now write the spelling you chose</p><br><input type="text" id="inp" lang="hi" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Write it here"><div class="row"><button class="btn" id="chk">Check</button></div>`;
+const inp=$("inp");inp.focus();inp.onkeydown=e=>{if(e.key==="Enter")$("chk").click()};
+$("chk").onclick=()=>{if(done||!inp.value.trim())return;done=1;const typed=nf(inp.value),c1=ch===d.h,c2=typed===nf(d.h);
+bs.forEach(x=>{x.classList.remove("sel");if(x.textContent===d.h)x.classList.add("ok");else if(x.textContent===ch)x.classList.add("no")});inp.disabled=true;$("chk").hidden=true;
+record(d,c1&&c2);feedback(c1&&c2,d,`Your choice: ${c1?"right":"wrong"}. Your writing: ${c2?"right":diff(typed,d.h)}.`)}}})},
+pick(){const d=pick(x=>variants(x.h).length>=2);if(!d)return none();const o=shuf([d.h,...shuf(variants(d.h)).slice(0,3)]);cur=d;
+$("card").innerHTML=head("Which spelling is correct?",esc(d.e))+`<div class="opts">${o.map(t=>`<button class="opt hi">${esc(t)}</button>`).join("")}</div><div id="fb"></div>`;
+document.querySelectorAll(".opt").forEach(b=>b.onclick=()=>{if(cur.done)return;cur.done=1;const ok=b.textContent===d.h;b.classList.add(ok?"ok":"no");document.querySelectorAll(".opt").forEach(x=>{if(x.textContent===d.h)x.classList.add("ok")});record(d,ok);feedback(ok,d)})},
+type(){const d=pick(x=>x.e);if(!d)return none();cur=d;
+$("card").innerHTML=head("Write this in Hindi",esc(d.e))+`<input type="text" id="inp" lang="hi" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Type with your Hindi keyboard"><div class="row"><button class="btn" id="chk">Check</button><button class="btn alt" id="giv">Show answer</button></div><div id="fb"></div>`;
+const inp=$("inp");inp.focus();let done=0;
+const fin=(ok,giveup)=>{if(done)return;done=1;record(d,ok);inp.disabled=true;let ex="";if(!ok&&!giveup){ex=`You wrote: ${diff(nf(inp.value),d.h)}`}feedback(ok,d,ex)};
+$("chk").onclick=()=>{if(!inp.value.trim())return;fin(nf(inp.value)===nf(d.h))};$("giv").onclick=()=>fin(false,1);inp.onkeydown=e=>{if(e.key==="Enter")$("chk").click()}},
+spot(){const d=pick(x=>x.t.length>=2&&x.t.some(w=>DEV.test(w)&&variants(w).length));if(!d)return none();cur=d;
+const ix=shuf(d.t.map((w,i)=>i).filter(i=>DEV.test(d.t[i])&&variants(d.t[i]).length))[0];const bad=shuf(variants(d.t[ix]))[0];const t=d.t.slice();t[ix]=bad;
+$("card").innerHTML=head("One word is misspelt. Tap it.","")+`<div class="toks">${t.map((w,i)=>`<button class="tok" data-i="${i}">${esc(w)}</button>`).join("")}</div><div id="fb"></div>`;
+let done=0;document.querySelectorAll(".tok").forEach(b=>b.onclick=()=>{if(done)return;done=1;const ok=+b.dataset.i===ix;b.classList.add(ok?"ok":"no");if(!ok)document.querySelector(`.tok[data-i="${ix}"]`).classList.add("ok");record(d,ok);feedback(ok,d,`The wrong word was <span class="x hi">${esc(bad)}</span>, correctly <span class="hi">${esc(d.t[ix])}</span>.`)})},
+cloze(){const fw=x=>x.t.map((w,i)=>GROUPS.findIndex(g=>g.includes(w))>=0?i:-1).filter(i=>i>=0);const d=pick(x=>x.t.length>=2&&fw(x).length);if(!d)return none();cur=d;
+const ix=shuf(fw(d))[0],g=GROUPS.findIndex(g=>g.includes(d.t[ix])),o=shuf(GROUPS[g]).slice(0,4);if(!o.includes(d.t[ix]))o[0]=d.t[ix];
+const t=d.t.map((w,i)=>i===ix?'<span class="blank"></span>':esc(w)).join(" ");
+$("card").innerHTML=head("Pick the word that fits the gap",t,1)+`${d.e?`<p class="task">Meaning: ${esc(d.e)}</p>`:""}<div class="opts">${shuf(o).map(w=>`<button class="opt hi">${esc(w)}</button>`).join("")}</div><div id="fb"></div>`;
+let done=0;document.querySelectorAll(".opt").forEach(b=>b.onclick=()=>{if(done)return;done=1;const ok=b.textContent===d.t[ix];b.classList.add(ok?"ok":"no");document.querySelectorAll(".opt").forEach(x=>{if(x.textContent===d.t[ix])x.classList.add("ok")});record(d,ok);feedback(ok,d,RULE[g])})},
+order(){const d=pick(x=>x.t.length>=3&&x.t.length<=7&&new Set(x.t).size>1);if(!d)return none();cur=d;
+let sh=d.t.map((w,i)=>({w,i}));do{sh=shuf(sh)}while(sh.map(x=>x.w).join(" ")===d.h);let ans=[],done=0;
+$("card").innerHTML=head("Put the words in the right order",esc(d.e))+`<div class="ans" id="ans"></div><div class="chips" id="chips"></div><div class="row"><button class="btn" id="chk">Check</button><button class="btn alt" id="clr">Start over</button></div><div id="fb"></div>`;
+const draw=()=>{$("ans").innerHTML=ans.map(x=>`<button class="chip" data-i="${x.i}">${esc(x.w)}</button>`).join("");$("chips").innerHTML=sh.filter(x=>!ans.includes(x)).map(x=>`<button class="chip" data-i="${x.i}">${esc(x.w)}</button>`).join("");
+$("ans").querySelectorAll(".chip").forEach((b,k)=>b.onclick=()=>{if(!done){ans.splice(k,1);draw()}});
+const rest=sh.filter(x=>!ans.includes(x));$("chips").querySelectorAll(".chip").forEach((b,k)=>b.onclick=()=>{if(!done){ans.push(rest[k]);draw()}})};draw();
+$("clr").onclick=()=>{if(!done){ans=[];draw()}};
+$("chk").onclick=()=>{if(done||ans.length<sh.length)return;done=1;const ok=ans.map(x=>x.w).join(" ")===d.h;record(d,ok);feedback(ok,d)}}};
+function diff(a,b){const x=Array.from(a),y=Array.from(b),n=x.length,m=y.length,L=Array.from({length:n+1},()=>Array(m+1).fill(0));
+for(let i=n-1;i>=0;i--)for(let j=m-1;j>=0;j--)L[i][j]=x[i]===y[j]?L[i+1][j+1]+1:Math.max(L[i+1][j],L[i][j+1]);
+let i=0,j=0,o="";while(i<n){if(j<m&&x[i]===y[j]){o+=esc(x[i]);i++;j++}else if(j<m&&L[i+1][j]<L[i][j+1]){j++}else{o+=`<span class="x">${esc(x[i])}</span>`;i++}}return `<span class="hi">${o}</span>`}
+function none(){$("card").innerHTML="<p>No items fit this drill with the current filter. Try “words and phrases”.</p>"}
+function testStep(){if(!T)T={n:0,N:20,log:[]};if(T.n>=T.N){const w=T.log.filter(x=>!x.ok),s=T.N-w.length;
+$("card").innerHTML=`<p class="task">Test finished</p><div class="prompt big">${s} / ${T.N}</div>`+(w.length?`<p>To review:</p><table>${w.map(x=>`<tr><td class="hi">${esc(x.d.h)}</td><td>${esc(x.d.e)}</td></tr>`).join("")}</table>`:"<p>Every answer was right.</p>")+`<div class="row"><button class="btn" id="again">Take another test</button></div>`;
+$("again").onclick=()=>{T=null;render()};return}
+T.n++;const n=T.n;R[Math.random()<.5?"pick":"type"]();$("card").insertAdjacentHTML("afterbegin",`<p class="task">Question ${n} of ${T.N}</p>`)}
+function render(){$("how").textContent=HOW[mode]||"";if(cur)last=cur.i;cur=null;if(mode==="test")testStep();else{T=null;R[mode]()}stats()}
+$("tabs").innerHTML=MODES.map(m=>`<button role="tab" data-m="${m[0]}" aria-selected="${m[0]===mode}">${m[1]}</button>`).join("");
+$("tabs").onclick=e=>{const b=e.target.closest("button");if(!b)return;mode=b.dataset.m;document.querySelectorAll("#tabs button").forEach(x=>x.setAttribute("aria-selected",x===b));render()};
+$("set").innerHTML=`<option value="all">All sets</option>`+SETS.map(s=>`<option value="${esc(s)}">${esc(lab(s))}</option>`).join("");
+$("set").onchange=e=>{setf=e.target.value;render()};
+$("scope").onchange=e=>{scope=e.target.value;render()};
+$("reset").onclick=()=>{if($("reset").dataset.s){S={};save();stats();$("reset").textContent="Clear my progress";delete $("reset").dataset.s}else{$("reset").dataset.s=1;$("reset").textContent="Tap again to confirm"}};
+document.addEventListener("keydown",e=>{if(e.key==="Enter"&&document.activeElement===document.body&&$("next"))$("next").click()});
+render();
+</script>
+</body>
+</html>

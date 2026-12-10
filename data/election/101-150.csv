@@ -1,0 +1,51 @@
+Serial,Hindi,English
+101,प्लास्टिक बाक्स,Plastic box
+102,ब्रेल लिपि,Braille script
+103,उम्मीदवारों की संख्या,Number of candidates
+104,इनमें से कोई नहीं,None of the above
+105,कन्ट्रोल यूनिट चेक करें,Check the control unit
+106,पावर स्विच,Power switch
+107,दिनांक,Date
+108,समय,Time
+109,बैटरी स्टेटस,Battery status
+110,पावर स्वीच ऑफ,Power switch off
+111,डिस्पले,Display
+112,रिजल्ट,Result
+113,वीवीपैट,VVPAT
+114,कैरीकेस से बाहर नहीं निकालना,Do not remove from carry case
+115,हैण्डिल उठाना,Lift handle
+116,उल्टा-सीधा,Upside down
+117,धूप-धूल,Sunlight and dust
+118,तेज रोशनी से बचाना,Protect from bright light
+119,पृथक से एक बैटरी,Separate battery
+120,मॉकपोल की मुहर,Mock poll seal
+121,49 एम.ए. फार्म,Form 49 MA
+122,काले रंग का लिफाफा,Black envelope
+123,मतदाता सूची,Voter list
+124,एकीकृत मूल मतदाता सूची,Integrated mother roll
+125,अनुपूरक सूची,Supplementary list
+126,प्रविष्टियां,Entries
+127,विवरण का चार्ट,Detail chart
+128,पुरुष, महिला मतदाता,Male, female voters
+129,परिवर्धन,Addition
+130,विलोपन/अपमार्जन,Deletion/Removal
+131,संशोधन,Correction
+132,नाम शुद्धि,Name correction
+133,संकेतांक #,Symbol #
+134,ए०एस०डी० वोटर,ASD voter
+135,वर्णमाला क्रम,Alphabetical order
+136,एल्फावेट लोकेटर,Alphabet locator
+137,वर्गीकृत सेवानियोजित,Categorized deployed
+138,प्राक्सी मतदाता,Proxy voter
+139,Delete लिखा,Marked as Delete
+140,पी0वी0 लिखा,Marked as PV
+141,ग्रीन पेपरसील,Green paper seal
+142,स्पेशल टैग,Special tag
+143,सीरियल नंबर,Serial number
+144,क्षतिग्रस्त,Damaged
+145,प्रारूप 1,Format 1
+146,प्रारूप 2,Format 2
+147,प्रारूप 3,Format 3
+148,टेण्डर वोट,Tender vote
+149,प्रत्याशी,Candidate
+150,निर्वाचन अभिकर्ता,Election agent

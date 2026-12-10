@@ -1,0 +1,251 @@
+Serial,Hindi,English
+251,वॉलिंटियर,Volunteer
+252,मतदाता सहायता काउंटर,Voter Assistance Counter
+253,मतदाता सहायता प्रतिनिधि,Voter Assistance Representative
+254,हिंदी तथा अंग्रेजी संकेत,Hindi and English Signage
+255,प्रवेश सूची,Entry List
+256,निकासी सूची,Exit List
+257,समय टिकर,Time Ticker
+258,वॉटर स्टेशन,Water Station
+259,प्रथम सहायता बैग,First Aid Bag
+260,आपातकालीन किट,Emergency Kit
+261,फायर एक्सटिंग्विशर,Fire Extinguisher
+262,सम्पर्क अधिकारी,Contact Officer
+263,रिप्लेसमेंट बैटरी,Replacement Battery
+264,इकाई नियंत्रण यंत्र,Control Unit
+265,मतदाता मार्गदर्शिका,Voter Guide
+266,गोपनीयता स्क्रीन,Privacy Screen
+267,उपस्थित प्रत्याशी सूची,Present Candidates List
+268,मतदाता सहायता पर्ची,Voter Help Leaflet
+269,मतदाता संपर्क सूची,Voter Contact List
+270,ईवीएम टेस्ट रिकॉर्ड,EVM Test Record
+271,वोटिंग बटन,Voting Button
+272,वोटिंग लेबल,Voting Label
+273,वोटिंग चिन्ह,Voting Symbol
+274,मतदाता कतार,Voter Queue
+275,कतार प्रबंधक,Queue Manager
+276,मदद करने वाला कर्मचारी,Assistance Staff
+277,वयस्क निरीक्षण,Adult Supervision
+278,छात्र स्वयंसेवक,Student Volunteer
+279,पार्टी एजेंट सूची,Party Agent List
+280,अभियान क्षेत्र,Campaign Area
+281,नजदीकी स्वास्थ्य केंद्र,Nearby Health Center
+282,स्थानीय पुलिस स्टेशन,Local Police Station
+283,क्षेत्रीय समन्वयक,Regional Coordinator
+284,मतदाता सूची अद्यतन,Voter List Update
+285,असाइन किए गए बूथ,Assigned Booths
+286,परिवहन व्यवस्थापक,Transport Coordinator
+287,बोथ चेकलिस्ट-Booth Checklist,Booth Checklist (duplicate label)
+288,सिग्नल बूस्टर,Signal Booster
+289,नेटवर्क कनेक्शन,Network Connection
+290,डेटा बैकअप,Data Backup
+291,रोस्टर अपडेट,Roster Update
+292,वोल्टेज मॉनीटर,Voltage Monitor
+293,ईवीएम लॉग,EVM Log
+294,वोटलोड रिपोर्ट,Vote Load Report
+295,वोटिंग दर रिपोर्ट,Voting Rate Report
+296,समय-सीमा संकेत,Time-limit Indicator
+297,मॉर्निंग ब्रिफिंग,Morning Briefing
+298,ईवनिंग ब्रेकडाउन,Evening Breakdown
+299,डेली समरी,Daily Summary
+300,फीडबैक बॉक्स,Feedback Box
+301,टेम्पलेट फॉर्म-Template Form,Template Form
+302,वर्ड रिकॉर्डिंग,Word Recording
+303,आवश्यक रसीद,Required Receipt
+304,कस्टोडियन रजिस्टर,Custodian Register
+305,फील्ड नोट्स,Field Notes
+306,लेबर सहायता,Labour Assistance
+307,स्थापना टीम,Setup Team
+308,शिफ्ट चार्ट,Shift Chart
+309,रोलिंग शिफ्ट,Roster Shift
+310,चेकपोज़िशन,Check Position
+311,सुरक्षा चेक,Security Check
+312,पहचान सत्यापन,Identity Verification
+313,फोटो सत्यापन,Photo Verification
+314,दस्तावेज सत्यापन,Document Verification
+315,वोटर ईंट्री लॉग,Voter Entry Log
+316,वोटर निकासी लॉग,Voter Exit Log
+317,सर्विस वोटर,Service Voter
+318,डिप्लोमेटिक मतदाता,Diplomatic Voter
+319,सेना मतदाता,Service Personnel Voter
+320,पेपर बैलट नमूना,Paper Ballot Sample
+321,बैलेट बॉक्स,Ballot Box
+322,डबल चेक,Double Check
+323,मैनुअल कट-ऑफ,Manual Cut-off
+324,प्रमाणन हस्ताक्षर,Certification Signature
+325,तुरंत रिपोर्टिंग,Immediate Reporting
+326,अनुपस्थिति नोटिस,Absence Notice
+327,परिवर्तन लॉग,Change Log
+328,हास्पिटलिटी नोट,Hospitality Note
+329,दिन भर रोटेशन,All-day Rotation
+330,मोड प्रश्न,Mode Query
+331,रोल आउट प्लान,Roll-out Plan
+332,प्रेरक संदेश,Motivational Message
+333,आधार सत्यापन,Aadhaar Verification
+334,ईपीआईसी सत्यापन,EPIC Verification
+335,इलेक्ट्रॉनिक सूची,Electronic Roll
+336,कागजी सूची,Paper Roll
+337,सहायक उपकरण,Auxiliary Equipment
+338,कॉन्टिन्जेंसी प्लान,Contingency Plan
+339,रिस्क असेसमेंट,Risk Assessment
+340,समीक्षा रिपोर्ट,Review Report
+341,नियमों का पालन,Regulatory Compliance
+342,कन्ट्रोल रूम,Control Room
+343,सेंसर मोड,Sensor Mode
+344,वोटर पॉइंटिंग,Voter Pointing
+345,अनुमति सीमाएँ,Permission Limits
+346,प्रमाण-पत्र सत्यापन,Certificate Verification
+347,साफ्टवेयर वर्ज़न,Software Version
+348,हार्डवेयर वर्ज़न,Hardware Version
+349,फर्मवेयर लॉग,Firmware Log
+350,सेल्फ-टेस्ट,Self Test
+351,रिचार्ज स्टेशन,Recharge Station
+352,वायल इन्वेंट्री,Vial Inventory
+353,बैलेट काउंटर,Ballot Counter
+354,टैम्पर प्रूफ़ लेबल,Tamper-proof Label
+355,सील ट्रैकिंग,Seal Tracking
+356,सील रिकॉर्ड,Seal Record
+357,वॉइस अलर्ट,Voice Alert
+358,विजुअल अलर्ट,Visual Alert
+359,हैंड ट्रीटमेंट,Hand Treatment
+360,प्राकृतिक आपदा योजना,Natural Disaster Plan
+361,विश्वसनीय संपर्क,Trusted Contact
+362,कंसोल ऑपरेटर,Console Operator
+363,ऑडिट ट्रेल,Audit Trail
+364,लेखा जांच,Audit Check
+365,रिस्क रिपोर्ट,Risk Report
+366,विवाद समाधान,Dispute Resolution
+367,शिकायत निवारण,Complaint Redressal
+368,कन्टिन्यूइटी प्लान,Continuity Plan
+369,अलर्ट मैकनिज्म,Alert Mechanism
+370,गोपनीयता नीति,Privacy Policy
+371,प्रलेखन दिशा-निर्देश,Documentation Guidelines
+372,माल-लाभ रिपोर्ट,Asset Receipt Report
+373,उपकरण वापसी,Equipment Return
+374,नष्ट सामाग्री रिपोर्ट,Damaged Materials Report
+375,राहत एजेंट,Relief Agent (duplicate)
+376,विवरणिका,Index
+377,सूचना पट्टिका,Information Plaque
+378,आदेश सूची,Order List
+379,प्राप्ति सूची,Receiving List
+380,भविष्य के नोट्स,Future Notes
+381,फील्ड संपर्क,Field Contact
+382,सामुदायिक समन्वयक,Community Coordinator
+383,प्रेस संपर्क,Press Contact
+384,सेंट्रल लॉग,Central Log
+385,ट्रेनी सूची,Trainee List
+386,ट्रेनिंग शेड्यूल,Training Schedule
+387,रिफ्रेशर सत्र,Refresher Session
+388,फॉलो-अप चेक,Follow-up Check
+389,सर्वे रिपोर्ट,Survey Report
+390,जन संपर्क,Public Liaison
+391,छात्र मार्गदर्शक,Student Guide
+392,अतिथि पंजीकरण,Guest Registration
+393,निरीक्षण चेकलिस्ट,Inspection Checklist
+394,विभागीय समन्वय,Departmental Coordination
+395,ड्यूटी रोटेशन,Duty Rotation
+396,मॉड्यूलर प्रशिक्षण,Modular Training
+397,वोटर शिक्षा,Voter Education
+398,सुरक्षा मार्गदर्शिका,Security Guideline
+399,दिशा निर्देश,Directional Instruction
+400,सामग्री वितरण,Material Distribution
+401,विशेष मतदाता पंजीकरण,Special Voter Registration
+402,ब्रेल बैलेट,Braille Ballot
+403,स्पेशल सहायता फॉर्म,Special Assistance Form
+404,दिव्यांगता प्रमाण-पत्र,Disability Certificate
+405,चलने में असमर्थ मतदाता,Immobile Voter
+406,सुनवाई विकलांग मतदाता,Hearing Impaired Voter
+407,दृष्टिहीन मतदाता,Visually Impaired Voter
+408,ब्रह्मांडीय सहयोग,Universal Assistance
+409,प्रयोजन पत्र,Purpose Letter
+410,व्यक्तिगत सहायक,Personal Assistant
+411,सहायक उपकरण सूची,Assistive Devices List
+412,प्रयोगात्मक मदद,Practical Assistance
+413,समय निर्देश,Timing Instruction
+414,योग्यता मापदण्ड,Eligibility Criteria
+415,विशेष टिकट,Special Ticket
+416,डोरेट टिकट,Door-to-door Ticket
+417,रोलिंग सहायता,Rolling Assistance
+418,विशेष बूथ,Special Booth
+419,परिवहन सहायता,Transport Assistance
+420,प्राथमिक चिकित्सा,Primary Medical Aid
+421,सहायता संपर्क,Assistance Contact
+422,राहत केन्द्र,Relief Center
+423,नजदीकी अस्पताल,Nearest Hospital
+424,पर्यवेक्षण प्रपत्र,Supervision Form
+425,आबंटन तालिका,Allocation Table
+426,इन्वेंट्री रजिस्टर,Inventory Register
+427,नमुना मतपत्र,Sample Ballot
+428,नामांकन सूची,Nomination List
+429,प्रत्याशियों का विवरण,Candidate Details
+430,उम्मीदवार संपर्क,Candidate Contact
+431,उम्मीदवार एजेंट,Candidate Agent
+432,कैंडिडेट फाइल,Candidate File
+433,मतदाता शिकायत फाइल,Voter Complaint File
+434,वैकल्पिक मतदाता सूची,Alternate Voter List
+435,अस्पताल मतदाता,Hospital Voter
+436,कैम्पस मतदाता,Campus Voter
+437,मोबाइल बूथ,Mobile Booth
+438,आवागमन योजना,Traffic Plan
+439,सीनियर पर्यवेक्षक,Senior Supervisor
+440,वोटर सहायता पोर्टल,Voter Assistance Portal
+441,नियमित निरीक्षण,Regular Inspection
+442,निर्धारित समय सीमा,Defined Timeframe
+443,कंटेनर लेबल,Container Label
+444,वोटिंग मशीन आईडी,Voting Machine ID
+445,कम्पार्टमेंट नंबर,Compartment Number
+446,सीरियल नंबर,Serial Number
+447,लॉगबुक,Logbook
+448,रिज़र्व सामग्री,Reserve Materials
+449,प्रोटेक्शन कवर,Protection Cover
+450,वोटिंग मशीन सुरक्षा, voting machine security
+451,वोटर शांति जोन,Voter Peace Zone
+452,स्थानीय समन्वय समिति,Local Coordination Committee
+453,संपत्ति सूची,Property Inventory
+454,यातायात प्रहरी,Traffic Marshal
+455,सुरक्षा कोड,Security Code
+456,बैक-अप किट,Backup Kit
+457,विकल्प फॉर्म,Option Form
+458,कम्प्लायंस चेकलिस्ट,Compliance Checklist
+459,निगरानी रिपोर्ट,Monitoring Report
+460,ऑन-साइट सहायता,On-site Assistance
+461,प्रवेश लॉग,Entry Log
+462,निकासी लॉग,Exit Log
+463,ऑफिस टाइमिंग,Office Timing
+464,फाइनल हैंडओवर,Final Handover
+465,डेली हैंडओवर,Daily Handover
+466,यूज़र गाइड,User Guide
+467,टिकट सत्यापन,Ticket Verification
+468,ईवीएम कंट्रोल नंबर,EVM Control Number
+469,वोटर एलर्ट,Voter Alert
+470,सुरक्षा अवलोकन,Security Overview
+471,डाटा एंट्री पोर्टल,Data Entry Portal
+472,रियर इंजीनियर,Rear Engineer
+473,फील्ड ऑपरेशन,Field Operation
+474,किसी भी समय सहायता,Help at Any Time
+475,प्राथमिकता सूची,Priority List
+476,मित्रता रजिस्टर,Courtesy Register
+477,निगरानी एप्लिकेशन,Monitoring Application
+478,रेड ज़ोन मार्कर,Red Zone Marker
+479,वोटिंग सिंबोल चार्ट,Voting Symbol Chart
+480,वोटर गाइड पैनल,Voter Guide Panel
+481,प्रवेश बैंड,Entry Band
+482,विफलता रिपोर्ट,Failure Report
+483,रिपेयर टिकट,Repair Ticket
+484,संदर्भ दस्तावेज,Reference Document
+485,सुरक्षा निर्देश,Security Instructions
+486,फील्ड रिकॉर्ड,Field Record
+487,रोल बैक योजना,Rollback Plan
+488,फीडबैक सर्वे,Feedback Survey
+489,अंतिम सत्यापन सूची,Final Verification Checklist
+490,व्यवस्थापक रिपोर्ट,Administrator Report
+491,सीमांत मतदाता,Marginal Voter
+492,अतिरिक्त आभासी सूची,Supplementary Virtual List
+493,ईवीएम फंक्शन टेस्ट,EVM Function Test
+494,सतर्कता सत्र,Vigilance Session
+495,स्थानीय संपर्क सङ्ग्रह,Local Contact Repository
+496,विकल्प फॉर्म संख्या,Option Form Number
+497,निदेशक रिपोर्ट,Director Report
+498,आधिकारिक परिपत्र,Official Circular
+499,वोटर गनशीलता,Voter Sensitization
+500,निर्वाचन चित्र,Voting Illustration

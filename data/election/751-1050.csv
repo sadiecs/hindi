@@ -1,0 +1,301 @@
+Serial,Hindi,English
+751,प्रत्याशी प्रचार रिसीविंग डेटा,Candidate Campaign Receiving Data
+752,प्रत्याशी प्रचार बैकअप डेटा,Candidate Campaign Backup Data
+753,प्रत्याशी प्रचार इमरजेंसी डेटा,Candidate Campaign Emergency Data
+754,प्रत्याशी प्रचार शिकायत डेटा,Candidate Campaign Complaint Data
+755,प्रत्याशी प्रचार समाधान डेटा,Candidate Campaign Resolution Data
+756,प्रत्याशी प्रचार फाइनल डेटा,Candidate Campaign Final Data
+757,प्रत्याशी प्रचार निष्कर्ष डेटा,Candidate Campaign Conclusion Data
+758,प्रत्याशी प्रचार फीडबैक डेटा,Candidate Campaign Feedback Data
+759,प्रत्याशी प्रचार विश्लेषण रिपोर्ट,Candidate Campaign Analysis Report
+760,प्रत्याशी प्रचार प्रमाण-पत्र,Candidate Campaign Certificate
+761,प्रत्याशी सूची,Candidate List
+762,प्रत्याशी पैनल,Candidate Panel
+763,प्रत्याशी पंजीकरण,Candidate Registration
+764,प्रत्याशी नामांकन फॉर्म,Nomination Form
+765,नामांकन पुष्टिकरण,Nomination Confirmation
+766,नामांकन अस्वीकार,Nomination Rejection
+767,नामांकन विवरण,Nomination Details
+768,उपयोगिता प्रमाण,Utility Certificate
+769,प्रत्याशी घोषणा-पत्र,Candidate Declaration
+770,प्रत्याशी खर्च विवरण,Candidate Expenditure Statement
+771,प्रत्याशी वित्तीय रिपोर्ट,Candidate Financial Report
+772,प्रत्याशी निकासी,Withdrawal of Candidature
+773,प्रत्याशी प्रतिस्थापन,Candidate Replacement
+774,प्रत्याशी सूची अद्यतन,Candidate List Update
+775,उम्मीदवार चिह्न,Candidate Symbol
+776,चुनावी चिह्न पंजीकरण,Symbol Registration
+777,चुनावी प्रतीक सूची,Party Symbol List
+778,चुनावी रंग,Party Colour
+779,चुनावी घोषणापत्र,Electoral Manifesto
+780,प्रार्थी पहचान,Creditor Identity
+781,उम्मीदवारका फोटो,Candidate Photograph
+782,चुनावी भाषण,Campaign Speech
+783,प्रचार सामग्री वितरण,Campaign Material Distribution
+784,प्रचार अनुमति,Campaign Permit
+785,प्रचार प्रतिबंध,Campaign Restriction
+786,रैली प्रबंधन,Rally Management
+787,रैली परमिट,Rally Permit
+788,रैली मार्ग,Rally Route
+789,रैली सुरक्षा,Rally Security
+790,जनसंपर्क रिपोर्ट,Public Liaison Report
+791,डोर-टू-डोर अभियान,Door-to-door Campaign
+792,फ्लेक्स पैनल,Flex Panel
+793,पोस्टर वितरण,Poster Distribution
+794,हैरो कार्ड,Hero Card
+795,चयन पर्ची,Selection Slip
+796,वोटर संपर्क सूची,Voter Contact List
+797,वोलंटियर सूची,Volunteer Roster
+798,प्रत्याशी संपर्क जानकारी,Candidate Contact Info
+799,प्रचार टीम,Campaign Team
+800,प्रचार समन्वयक,Campaign Coordinator
+801,प्रचार प्रशिक्षण,Campaign Training
+802,प्रचार चेकलिस्ट,Campaign Checklist
+803,प्रचार रिकॉर्ड,Campaign Record
+804,प्रचार निगरानी,Campaign Monitoring
+805,प्रचार मॉक पोल,Campaign Mock Poll
+806,प्रचार क्लोज रिपोर्ट,Campaign Close Report
+807,प्रचार सीलिंग,Campaign Sealing
+808,प्रचार जमा-पत्र,Campaign Submission Form
+809,प्रचार रिसीविंग,Campaign Receiving
+810,प्रचार बैकअप,Campaign Backup
+811,प्रचार इमरजेंसी,Campaign Emergency
+812,प्रचार शिकायत,Campaign Complaint
+813,प्रचार समाधान,Campaign Resolution
+814,प्रचार फीडबैक,Campaign Feedback
+815,प्रचार विश्लेषण,Campaign Analysis
+816,प्रचार मूल्यांकन,Campaign Evaluation
+817,प्रचार पर्यवेक्षण,Campaign Supervision
+818,प्रचार नियंत्रण,Campaign Control
+819,प्रचार संचालन,Campaign Operation
+820,प्रचार दस्तावेज,Campaign Document
+821,प्रचार डेटा,Campaign Data
+822,प्रचार संक्षेप,Campaign Summary
+823,प्रचार अनुशंसाएँ,Campaign Recommendations
+824,चुनावी नैतिकता,Electoral Ethics
+825,विरोध दर्ज करना,File Objection
+826,विरोध निपटान,Objection Resolution
+827,विवाद निपटान रिपोर्ट,Dispute Resolution Report
+828,न्यायालयीन आदेश,Judicial Order
+829,न्यायिक अपील,Judicial Appeal
+830,अस्थायी आदेश,Interim Order
+831,अधिवक्ता संपर्क,Legal Counsel Contact
+832,विधिक रिकॉर्ड,Legal Record
+833,विधिक निर्देश,Legal Instructions
+834,विधिक अनुपालन सत्यापन,Legal Compliance Verification
+835,अनुशासनात्मक कार्रवाई,Disciplinary Action
+836,अभियोजन प्रलेखन,Prosecution Documentation
+837,गैरकानूनी प्रचार रिपोर्ट,Illegal Campaigning Report
+838,धारा उल्लंघन रिपोर्ट,Section Violation Report
+839,अस्थायी निलंबन,Temporary Suspension
+840,निरस्तीकरण आदेश,Disqualification Order
+841,अनुमोदन पत्र,Approval Letter
+842,परामर्श रिकॉर्ड,Consultation Record
+843,समझौता पत्र,Settlement Letter
+844,अनुमोदन सूची,Approval List
+845,वोटिंग बूथ रिपोर्ट,Booth Report
+846,बूथ निरीक्षण,Booth Inspection
+847,बूथ स्थिति रिपोर्ट,Booth Status Report
+848,बूथ सुरक्षा माप,Booth Security Measures
+849,बूथ आपूर्ति सूची,Booth Supply List
+850,बूथ स्टाफ सूची,Booth Staff List
+851,बूथ तैनाती रिपोर्ट,Booth Deployment Report
+852,बूथ लॉजिस्टिक्स,Booth Logistics
+853,बूथ इमरजेंसी प्लान,Booth Emergency Plan
+854,बूथ निगरानी सूची,Booth Monitoring Roster
+855,बूथ शिफ्ट रोटेशन,Booth Shift Rotation
+856,बूथ गेट पास,Booth Gate Pass
+857,बूथ प्रवेश प्राधिकरण,Booth Entry Authorization
+858,बूथ निरीक्षण चेकलिस्ट,Booth Inspection Checklist
+859,बूथ प्रशिक्षण रिपोर्ट,Booth Training Report
+860,बूथ टेस्टिंग रिकॉर्ड,Booth Testing Record
+861,बूथ पावर लॉग,Booth Power Log
+862,बूथ किट,Booth Kit
+863,बूथ कंट्रोल सूची,Booth Control List
+864,बूथ संचार सूची,Booth Communication List
+865,बूथ एसेट रजिस्टर,Booth Asset Register
+866,बूथ आईडी कार्ड,Booth ID Card
+867,बूथ साइनबोर्ड,Booth Signboard
+868,बूथ मार्गदर्शक नोट,Booth Guidance Note
+869,बूथ विकल्प सूची,Booth Options List
+870,बूथ क्लीनिंग लॉग,Booth Cleaning Log
+871,बूथ फीडबैक फॉर्म,Booth Feedback Form
+872,बूथ निष्कर्ष रिपोर्ट,Booth Conclusion Report
+873,स्थानीय संपर्क सूची,Local Contact List
+874,जिला सत्यापन रिपोर्ट,District Verification Report
+875,जिला समन्वय बैठक,District Coordination Meeting
+876,जिला लॉजिस्टिक्स,District Logistics
+877,जिला आपूर्ति सूची,District Supply List
+878,जिला प्रशिक्षण शेड्यूल,District Training Schedule
+879,जिला रिपोर्टिंग टेम्पलेट,District Reporting Template
+880,जिला निगरानी टीम,District Monitoring Team
+881,जिला आपातकालीन टीम,District Emergency Team
+882,जिला मानव संसाधन,District Human Resources
+883,क्षेत्र विकास रिपोर्ट,Area Development Report
+884,क्षेत्रीय समन्वय बैठक,Regional Coordination Meeting
+885,क्षेत्रीय निरीक्षण रिपोर्ट,Regional Inspection Report
+886,क्षेत्रीय प्रशिक्षण रिपोर्ट,Regional Training Report
+887,क्षेत्रीय लॉजिस्टिक्स,Regional Logistics
+888,क्षेत्रीय आपूर्ति सूची,Regional Supply List
+889,क्षेत्रीय फीडबैक रिपोर्ट,Regional Feedback Report
+890,क्षेत्रीय मूल्यांकन रिपोर्ट,Regional Evaluation Report
+891,क्षेत्रीय निगरानी सूची,Regional Monitoring Roster
+892,सर्वेक्षण रिपोर्ट,Survey Report
+893,जनसांख्यिकीय डेटा,Demographic Data
+894,मतदाता आयु वर्ग,Voter Age Group
+895,मतदाता लैंगिक वितरण,Voter Gender Distribution
+896,मतदाता स्थानिक वितरण,Voter Spatial Distribution
+897,मतदाता सहभागिता दर,Voter Turnout Rate
+898,मतदाता अनुपस्थिति दर,Voter Absence Rate
+899,मतदाता मतदान पैटर्न,Voting Pattern
+900,मतदाता प्रवृत्ति विश्लेषण,Voter Trend Analysis
+901,भौगोलिक सूचना प्रणाली,Geographic Information System
+902,मैपिंग रिपोर्ट,Mapping Report
+903,रूट विश्लेषण,Route Analysis
+904,स्थानिक योजना,Spatial Planning
+905,सर्वर लॉग,Server Log
+906,डेटा सत्यापन रिपोर्ट,Data Verification Report
+907,डेटा स्वच्छता रिकॉर्ड,Data Cleaning Record
+908,डेटा इंटीग्रिटी चेक,Data Integrity Check
+909,डेटा शूट एंड फिक्स,Data Shoot and Fix
+910,डेटा गोपनीयता नीति,Data Privacy Policy
+911,डेटा शेयरिंग समझौता,Data Sharing Agreement
+912,डेटा पहुंच अनुरोध,Data Access Request
+913,डेटा लीक रिपोर्ट,Data Leak Report
+914,सार्वजनिक डेटा रिपोर्ट,Public Data Report
+915,प्रदर्शन संकेतक,Performance Indicator
+916,की-परिणाम संकेतक,Key Outcome Indicator
+917,निगरानी एवं मूल्यांकन,Monitoring and Evaluation
+918,परियोजना लॉग,Project Log
+919,पाइलट परीक्षण रिपोर्ट,Pilot Test Report
+920,सुधार कार्ययोजना,Improvement Action Plan
+921,क्रियान्वयन रिपोर्ट,Implementation Report
+922,प्रभाव आकलन,Impact Assessment
+923,फॉलो-अप योजना,Follow-up Plan
+924,संसाधन आवंटन,Resource Allocation
+925,बजट सारांश,Budget Summary
+926,वित्तीय रिपोर्टिंग टेम्पलेट,Financial Reporting Template
+927,खर्च अनुमोदन,Expense Approval
+928,वित्तीय ऑडिट रिपोर्ट,Financial Audit Report
+929,खर्च नियन्त्रण नीतियाँ,Expense Control Policies
+930,सार्वजनिक लेखा परीक्षण,Public Accounts Audit
+931,सहमति पत्र,Consent Form
+932,डेटा उपयोग सहमति,Data Use Consent
+933,स्वैच्छिक भागीदारी,Voluntary Participation
+934,गोपनीयता समझौता,Confidentiality Agreement
+935,डिजिटल साइन-ऑफ,Digital Sign-off
+936,इलेक्ट्रॉनिक अनुमोदन,Electronic Approval
+937,ऑडिट ट्रेल,Audit Trail
+938,अंतिम सबमिशन रिपोर्ट,Final Submission Report
+939,प्रमाणन सूची,Certification List
+940,प्रमाणन रिकॉर्ड,Certification Record
+941,प्रमाणन सत्यापन,Certification Verification
+942,सर्टिफिकेट जारी करना,Issue Certificate
+943,रजिस्ट्रेशन चेक,Registration Check
+944,समाप्ति प्रमाणन,Completion Certification
+945,गुणवत्ता आश्वासन योजना,Quality Assurance Plan
+946,गुणवत्ता परीक्षण रिपोर्ट,Quality Testing Report
+947,रिस्क आकलन,Risk Assessment
+948,जोखिम न्यूनीकरण योजना,Risk Mitigation Plan
+949,कन्ट्रीजेंसी लॉजिस्टिक्स,Contingency Logistics
+950,इंसिडेंट रिपोर्ट,Incident Report
+951,रिपेयर लॉग,Repair Log
+952,वापसी अनुरोध,Return Request
+953,रिटर्न रिपोर्ट,Return Report
+954,सुरक्षित भंडारण रिकॉर्ड,Secure Storage Record
+955,हैंडओवर प्रलेखन,Handover Documentation
+956,हस्तांतर प्रमाण-पत्र,Handover Certificate
+957,आवश्यकता अनुरोध,Requisition Request
+958,संसाधन सूची,Resource List
+959,लॉजिस्टिक्स तालिका,Logistics Table
+960,फ्लीट प्रबंधन,Fleet Management
+961,ड्राइवर लॉग,Driver Log
+962,डिलीवरी स्वीकृति,Delivery Acceptance
+963,ट्रांसपोर्ट सुरक्षा,Transport Security
+964,वहन बीमा,Transit Insurance
+965,कस्टम क्लियरेंस,Customs Clearance
+966,इन्वेंटरी ऑडिट,Inventory Audit
+967,इन्वेंटरी समेकन,Inventory Reconciliation
+968,भंडारण शर्तें,Storage Conditions
+969,परिवहन रूट मानचित्र,Transport Route Map
+970,परिवहन शेड्यूल,Transport Schedule
+971,डिलिवरी पुष्टिकरण,Delivery Confirmation
+972,वितरण रिपोर्ट,Distribution Report
+973,रिटर्न शिपमेंट,Return Shipment
+974,रिटर्न सत्यापन,Return Verification
+975,तत्काल व्यवस्था,Immediate Arrangement
+976,हॉटलाइन संपर्क,Hotline Contact
+977,फील्ड सहायता टीम,Field Support Team
+978,ऑन-साइट तकनीशियन,On-site Technician
+979,रूटीन सर्विस नोट,Routine Service Note
+980,आपातकालीन रिपेयर प्लान,Emergency Repair Plan
+981,सुरक्षा पैमाना,Security Scale
+982,सुरक्षा समीक्षा,Security Review
+983,फीडबैक समेकन,Feedback Consolidation
+984,रिलीज़ नोट,Release Note
+985,पत्राचार रिकॉर्ड,Correspondence Record
+986,धारा अनुरोध,Section Request
+987,अधिवक्ता आदेश,Advocate Order
+988,प्राधिकरण पत्र,Authorization Letter
+989,डाटा एन्क्रिप्शन,Data Encryption
+990,पासवर्ड नीति,Password Policy
+991,दो-स्तरीय प्रमाणीकरण,Two-factor Authentication
+992,सर्वर बैकअप शेड्यूल,Server Backup Schedule
+993,कंट्रोल यूनिट इन्वेंटरी,Control Unit Inventory
+994,कन्ट्रोल यूनिट टेस्ट रिकॉर्ड,Control Unit Test Record
+995,वोटिंग रिकॉर्ड एंट्री,Voting Record Entry
+996,वोटिंग सत्यापन लॉग,Voting Verification Log
+997,वोटिंग निष्कर्ष सारांश,Voting Conclusion Summary
+998,वोटिंग डेटा संग्रह,Voting Data Collection
+999,वोटर संतुष्टि सर्वेक्षण,Voter Satisfaction Survey
+1000,सभी रिपोर्ट समेकित,Consolidated Reports
+1001,वर्गीकृत अभिलेख,Classified Records
+1002,शब्दावली परिशिष्ट,Glossary Appendix
+1003,अभिलेख समापन नोट,Archive Closure Note
+1004,प्रमाणिकरण प्रोटोकॉल,Authentication Protocol
+1005,डिजिटल हस्ताक्षर,Digital Signature
+1006,इलेक्ट्रॉनिक रिकॉर्ड स्टोरेज,Electronic Record Storage
+1007,फाइल इंडेक्स,File Index
+1008,संदर्भ कोड,Reference Code
+1009,प्रकार कोड,Type Code
+1010,दस्तावेज़ वर्गीकरण,Document Classification
+1011,संदर्भ तालिका,Reference Table
+1012,वर्जन नियंत्रण,Version Control
+1013,समीक्षा चक्र,Review Cycle
+1014,प्रकाशन नोट,Publication Note
+1015,सार्वजनिक प्रतिलिपि,Public Copy
+1016,गोपनीय प्रतिलिपि,Confidential Copy
+1017,स्रोत उद्धरण,Source Citation
+1018,उद्धरण सूची,Citation List
+1019,नोट्स और टिप्पणियाँ,Notes and Remarks
+1020,प्रलेखन संकेतक,Documentation Indicator
+1021,वितरण अनुक्रम,Distribution Sequence
+1022,प्रयोगकर्ता मैनुअल,User Manual
+1023,प्रशिक्षण मॉड्यूल,Training Module
+1024,प्रमाणीकरण मॉड्यूल,Certification Module
+1025,ऑनबोर्डिंग चेकलिस्ट,Onboarding Checklist
+1026,रोल आउट योजना,Rollout Plan
+1027,दीर्घकालिक समर्थन,Long-term Support
+1028,रोकथाम और निगरानी,Prevention and Monitoring
+1029,सुरक्षा अपग्रेड,Security Upgrade
+1030,सिस्टम संशोधन,System Patch
+1031,सर्विस स्तर समझौता,Service Level Agreement
+1032,डेटा प्रतिधारण नीति,Data Retention Policy
+1033,डेटा नष्ट करने की प्रक्रिया,Data Disposal Procedure
+1034,गोपनीयता प्रभाव आकलन,Privacy Impact Assessment
+1035,अनुपालन ऑडिट,Compliance Audit
+1036,आंतरिक समीक्षा,Internal Review
+1037,बाहरी समीक्षा,External Review
+1038,कार्यप्रदर्शन मूल्यांकन,Performance Appraisal
+1039,क्षमता निर्माण योजना,Capacity Building Plan
+1040,ट्रेनिंग शेड्यूल,Training Schedule
+1041,साझेदारी समझौता,Partnership Agreement
+1042,सेवा प्रदाता सूची,Service Provider List
+1043,उपठेकदार अनुबंध,Subcontractor Contract
+1044,सप्लायर रेट कार्ड,Supplier Rate Card
+1045,विभागीय समन्वय,Departmental Coordination
+1046,मासिक रिपोर्ट,Monthly Report
+1047,साप्ताहिक रिपोर्ट,Weekly Report
+1048,दैनिक रिपोर्ट,Daily Report
+1049,घटनाक्रम सारांश,Event Summary
+1050,हस्ताक्षर का मिलान,Signature Matching
