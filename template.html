@@ -44,7 +44,8 @@ input:focus,button:focus-visible,select:focus-visible{outline:3px solid var(--ac
 .btn.alt{background:var(--card);color:var(--ink)}
 .fb{margin-top:14px;padding:10px 14px;border-radius:10px;background:var(--card);border:1.5px solid var(--line)}
 .fb.ok{border-color:var(--ok);background:var(--okbg)}.fb.no{border-color:var(--bad);background:var(--badbg)}
-.fb b{font-weight:600}.fb .hi{font-size:22px}
+.fb b{font-weight:600}
+.why{margin-top:10px;font-size:15px;border-left:3px solid var(--acc);padding-left:10px}.why ul{margin:4px 0 8px 18px;padding:0}.why li{margin:3px 0}.why p{margin:4px 0 8px}.fb .hi{font-size:22px}
 .x{color:var(--bad);text-decoration:underline wavy}
 .blank{display:inline-block;min-width:54px;border-bottom:3px solid var(--acc);margin:0 4px}
 details{margin-top:22px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 16px}
@@ -85,16 +86,84 @@ const shuf=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=rnd(i+1);[a[i],
 const nf=s=>s.normalize("NFC").replace(/\s+/g," ").trim();
 const esc=s=>s.replace(/[&<>]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;"}[c]));
 function variants(s){const out=new Set();for(const [a,b] of SUBS){let p=-1;while((p=s.indexOf(a,p+1))>=0){const v=s.slice(0,p)+b+s.slice(p+a.length);if(v&&v!==s)out.add(v)}}return [...out]}
-const pool=()=>D.filter(d=>(setf==="all"||d.g.includes(setf))&&(scope==="all"||(scope==="w"?d.t.length===1:d.t.length>1)));
+const isWeak=d=>{const s=S[d.h];return !!s&&s.w>0&&s.r<2*s.w};
+const pool=()=>D.filter(d=>(setf==="all"||(setf==="weak"?isWeak(d):d.g.includes(setf)))&&(scope==="all"||(scope==="w"?d.t.length===1:d.t.length>1)));
 function weight(d){const s=S[d.h]||{r:0,w:0};return 1+4*s.w/(s.r+s.w+1)+(s.r+s.w===0?1:0)}
 function pick(f){const p=pool().filter(d=>d.i!==last&&DEV.test(d.h)&&(!f||f(d)));if(!p.length)return null;const ws=p.map(weight);let r=Math.random()*ws.reduce((a,b)=>a+b,0);for(let k=0;k<p.length;k++){r-=ws[k];if(r<=0)return p[k]}return p[p.length-1]}
 function record(d,ok){const s=S[d.h]||(S[d.h]={r:0,w:0});ok?s.r++:s.w++;if(T)T.log.push({d,ok});seen++;if(ok){hit++;streak++}else streak=0;save();stats()}
 function stats(){$("score").textContent=seen?`This session: ${hit}/${seen} correct, streak ${streak}`:`${D.length} entries loaded`;
-const w=D.filter(d=>S[d.h]&&S[d.h].w>0).sort((a,b)=>S[b.h].w-S[a.h].w).slice(0,10);
-$("weak").innerHTML=w.length?"<table>"+w.map(d=>`<tr><td class="hi">${esc(d.h)}</td><td>${esc(d.e)}</td><td>missed ${S[d.h].w}×</td></tr>`).join("")+"</table>":"<p>Nothing yet. Missed items will appear here.</p>"}
+const all=D.filter(isWeak).sort((a,b)=>S[b.h].w-S[a.h].w),w=all.slice(0,10);
+$("weak").innerHTML=w.length?"<table>"+w.map(d=>`<tr><td class="hi">${esc(d.h)}</td><td>${esc(d.e)}</td><td>missed ${S[d.h].w}×</td></tr>`).join("")+"</table>":"<p>Nothing yet. Missed items will appear here.</p>";
+if(all.length){$("weak").insertAdjacentHTML("beforeend",`<div class="row"><button class="btn" id="pw">Practise my weak words (${all.length})</button></div>`);$("pw").onclick=()=>{setf="weak";$("set").value="weak";render();try{window.scrollTo({top:0,behavior:"smooth"})}catch(e){}}}}
 function listen(t){try{const u=new SpeechSynthesisUtterance(t);u.lang="hi-IN";speechSynthesis.cancel();speechSynthesis.speak(u)}catch(e){}}
 function head(task,promptHtml,big){return `<p class="task">${task}</p><br><div class="prompt ${big?"hi big":""}">${promptHtml}</div>`}
 function feedback(ok,d,extra){const el=$("fb");el.className="fb "+(ok?"ok":"no");el.innerHTML=`<b>${ok?"Correct.":"Not quite."}</b> <span class="hi">${esc(d.h)}</span>${d.e?` means “${esc(d.e)}”`:""}. ${extra||""}<div class="row"><button class="btn" id="next">Next</button><button class="btn alt" id="hear">Listen</button></div>`;$("next").onclick=render;$("hear").onclick=()=>listen(d.h);$("next").focus()}
+const SOUND={"ा":"a long “aa”, as in father","ि":"a short “i”, as in bit","ी":"a long “ee”, as in feet","ु":"a short “u”, as in put","ू":"a long “oo”, as in moon","े":"a pure “e”, like “ay” in say without the glide","ै":"“ai”, as in hat or hair","ो":"“o”, as in go","ौ":"“au”, as in law"};
+const DESC={"ा":"aa","ि":"short i","ी":"long ee","ु":"short u","ू":"long oo","ृ":"vowel “ri”","े":"e","ै":"ai","ो":"o","ौ":"au","ं":"anusvara, nasal dot","ँ":"chandrabindu, moon and dot","ः":"visarga, soft “h”","़":"nukta, the dot under a letter","्":"halant, joins letters"};
+const MARK=/[\u0900-\u0903\u093A-\u094F]/;
+const sh=c=>MARK.test(c)?"◌"+c:c;
+const nm=c=>DESC[c]?`<b class="hi">${sh(c)}</b> (${DESC[c]})`:`<b class="hi">${esc(c)}</b>`;
+const RET={"ट":"त","ठ":"थ","ड":"द","ढ":"ध"};
+const NUKTA="The nukta (◌़) is the dot under a letter. It turns ज into ज़ (z), फ into फ़ (f), क into क़ (q), ख into ख़ (a throaty kh), ग into ग़, and ड, ढ into ड़, ढ़ (a flapped r). It is mostly used in words from Urdu, Persian, Arabic and English, such as ज़रूरी, फ़ोन, ख़ुश, and in ड़ or ढ़ inside everyday words like बड़ा.";
+const NASAL="Both ं and ँ mark a nasal sound. Use ँ when no vowel sign sits above the headline (आँख, हूँ, पाँच, माँ). Use ं before a consonant (संगीत, अंत) or when a vowel sign already sits above the headline (में, हैं, नहीं).";
+function ops(a,b){const n=a.length,m=b.length,L=Array.from({length:n+1},()=>Array(m+1).fill(0));
+for(let i=n-1;i>=0;i--)for(let j=m-1;j>=0;j--)L[i][j]=a[i]===b[j]?L[i+1][j+1]+1:Math.max(L[i+1][j],L[i][j+1]);
+let i=0,j=0,w="",r="";const out=[],fl=()=>{if(w||r)out.push([w,r]);w="";r=""};
+while(i<n||j<m){if(i<n&&j<m&&a[i]===b[j]){fl();i++;j++}else if(j>=m||(i<n&&L[i+1][j]>=L[i][j+1])){w+=a[i];i++}else{r+=b[j];j++}}
+fl();return out}
+function pairNote(w,r){
+if(SOUND[w]&&SOUND[r])return `${nm(r)} is read as ${SOUND[r]}, while ${nm(w)} is read as ${SOUND[w]}. Say the word aloud and listen to the vowel: this word needs ${nm(r)}.`;
+if((w==="ं"&&r==="ँ")||(w==="ँ"&&r==="ं"))return NASAL;
+if("शषस".includes(w)&&"शषस".includes(r))return `श, ष and स are three different letters. स is the plain “s”, श is “sh”, and ष is a retroflex “sh” found mostly in words from Sanskrit (विषय, भाषा, कृषि). This word is written with ${r}.`;
+if("नण".includes(w)&&"नण".includes(r))return `न is the ordinary “n”. ण is a retroflex “n” (tongue curled back) that appears in words from Sanskrit (कारण, प्रमाण, गुण) and almost never starts a word. This word is written with ${r}.`;
+if("बव".includes(w)&&"बव".includes(r))return `ब is “b” (बाल) and व is “v” or “w” (वन). They are different sounds, so say the word aloud: this one has ${r==="ब"?"a “b”":"a “v/w”"} sound.`;
+const ASP={"क":"ख","ग":"घ","च":"छ","ज":"झ","ट":"ठ","ड":"ढ","त":"थ","द":"ध","प":"फ","ब":"भ"};
+if(ASP[w]===r||ASP[r]===w){const pl=ASP[w]===r?w:r,as=ASP[w]===r?r:w;return `${as} is the aspirated sound, said with an extra puff of breath, and ${pl} is the plain sound with no puff. This word needs ${r}.`}
+if(RET[w]===r||RET[r]===w){const t=RET[w]?w:r,d=RET[w]?r:w;return `${t} is a retroflex sound (tongue curled back) and ${d} is a dental sound (tongue touching the teeth). This word needs ${r}.`}
+return `This letter must be ${r}, not ${w}. They sound different, so say the word slowly and listen for the ${r} sound.`}
+function missNote(c){
+if(c==="़")return NUKTA;
+if(SOUND[c]||c==="ृ")return `You left out the vowel sign ${nm(c)}${SOUND[c]?`, which is read as ${SOUND[c]}`:""}. Every vowel you hear after a consonant needs its sign, so listen for it.`;
+if(c==="्")return `You left out ${nm(c)}. It joins a letter to the next one with no “a” sound between them (as in the स्त of दोस्त), making a conjunct.`;
+if("ंँः".includes(c))return `You left out ${nm(c)}. This word has a nasal or breathy sound that is written with this mark.`;
+return `You left out the letter <b class="hi">${esc(c)}</b>. Say the word slowly, one syllable at a time, and give every sound its letter.`}
+function extraNote(c){
+if(c==="़")return `This word has no nukta. ${NUKTA}`;
+if(SOUND[c]||c==="ृ")return `You added the vowel sign ${nm(c)}, but this word has no such sound there. Listen for the vowel after each consonant.`;
+if(c==="्")return `You added ${nm(c)}. The two letters here are not joined: the first one keeps its “a” sound.`;
+if("ंँः".includes(c))return `You added ${nm(c)}, but this word has no nasal or breathy sound at that place.`;
+return `You added an extra letter <b class="hi">${esc(c)}</b>. Say the word slowly and count the sounds.`}
+function describe(w,r){
+if(!w)return Array.from(r).map(missNote).join("</li><li>");
+if(!r)return Array.from(w).map(extraNote).join("</li><li>");
+const A=Array.from(w),B=Array.from(r);
+if(A.length===1&&B.length===1)return `You wrote <b class="hi">${esc(sh(w))}</b> where the word needs <b class="hi">${esc(sh(r))}</b>. ${pairNote(w,r)}`;
+if(A.length===B.length)return A.map((c,k)=>c===B[k]?"":describe(c,B[k])).filter(Boolean).join("</li><li>");
+return `You wrote <b class="hi">${esc(w)}</b> where the word needs <b class="hi">${esc(r)}</b>. Compare the two letter by letter.`}
+function points(ri){const p=[];
+if(ri.includes("़"))p.push(NUKTA);
+if(ri.includes("ँ"))p.push(NASAL);else if(ri.includes("ं"))p.push(NASAL);
+if(ri.includes("ृ"))p.push("ृ is one vowel sign, “ri” (as in कृपया, गृह). It is not र plus ि.");
+if(ri.includes("ष"))p.push("ष is a retroflex “sh”, found mostly in words from Sanskrit (विषय, भाषा).");
+if(ri.includes("ण"))p.push("ण is a retroflex “n”, found in words from Sanskrit (कारण, प्रमाण) and almost never at the start of a word.");
+if(ri.includes("ज्ञ"))p.push("ज्ञ is the conjunct ज् + ञ, pronounced “gya”.");
+if(ri.includes("क्ष"))p.push("क्ष is the conjunct क् + ष, pronounced “ksh”.");
+if(/[ीि]/.test(ri)){const c=ri.includes("ी")?"ी":"ि";p.push(`The vowel sign ${nm(c)} is read as ${SOUND[c]}. ${c==="ी"?"ि":"ी"} would change the length of the vowel.`)}
+else if(/[ूु]/.test(ri)){const c=ri.includes("ू")?"ू":"ु";p.push(`The vowel sign ${nm(c)} is read as ${SOUND[c]}. ${c==="ू"?"ु":"ू"} would change the length of the vowel.`)}
+if(ri.includes("्")&&!/ज्ञ|क्ष/.test(ri))p.push("The halant ◌् joins two letters into a conjunct (as in the स्त of दोस्त), so the first letter loses its “a” sound.");
+return p.slice(0,4)}
+function whyRight(ri){const p=points(ri);return `<div class="why"><b>Why <span class="hi">${esc(ri)}</span> is right</b><ul>${p.length?p.map(x=>`<li>${x}</li>`).join(""):"<li>This word has no special marks. Write each sound you hear, in order.</li>"}</ul></div>`}
+function whySpelling(wr,ri,label){wr=nf(wr||"");ri=nf(ri);if(!wr)return whyRight(ri);if(wr===ri)return "";
+const o=ops(Array.from(wr),Array.from(ri)),items=o.length>4?["Several letters differ. Compare your spelling with the correct one letter by letter, then say the word aloud, one syllable at a time."]:o.map(([w,r])=>describe(w,r));
+const used=items.join(" "),p=points(ri).filter(x=>!used.includes(x));
+return `<div class="why"><b>Why ${label||"it"} is wrong</b><ul>${items.map(x=>`<li>${x}</li>`).join("")}</ul><b>Why <span class="hi">${esc(ri)}</span> is right</b><ul>${p.length?p.map(x=>`<li>${x}</li>`).join(""):"<li>Spelling in Hindi follows the sounds of the word. Every sound you hear has its own letter or vowel sign, and this spelling is the one that matches them.</li>"}</ul></div>`}
+const MEAN={"का":"of, before a masculine singular noun","की":"of, before a feminine noun","के":"of, before a masculine plural noun or when another postposition follows","में":"in","से":"from, by or with","पर":"on or at","को":"to","तक":"until or up to","और":"and (everyday)","एवं":"and (formal)","व":"and (short, formal)","या":"or","है":"is (singular)","हैं":"are (plural or respectful)","होगा":"will be (masculine singular)","द्वारा":"by (done by)","हेतु":"for the purpose of (formal)","लिए":"for"};
+function whyCloze(ch,ri,g,pv,nx){return `<div class="why"><b>Why it is wrong</b><ul><li>You chose <b class="hi">${esc(ch)}</b>, which means “${MEAN[ch]}”.</li><li>This phrase needs <b class="hi">${esc(ri)}</b>, “${MEAN[ri]}”.${g===0&&nx?` It has to agree with the word after it, “${esc(nx)}”.`:""}${g===3&&pv?` It has to agree with the word before it, “${esc(pv)}”.`:""}${g===2?" Official writing prefers एवं and व, and everyday speech uses और.":""}</li></ul><b>Rule to remember</b><p>${RULE[g]}</p></div>`}
+function whyOrder(ans,tk){let k=0;while(k<tk.length&&ans[k]===tk[k])k++;const fw=GROUPS.flat(),verbs=["है","हैं","होगा","करें","करना","जाता","जाती","जाते","किया"];
+const first=k===0?`The first word should be <b class="hi">${esc(tk[0])}</b>, not <b class="hi">${esc(ans[0])}</b>.`:`The first ${k} word${k===1?" is":"s are"} in the right place. Word ${k+1} should be <b class="hi">${esc(tk[k])}</b>, but you put <b class="hi">${esc(ans[k])}</b>.`;
+const hints=[];if(fw.includes(tk[k])||fw.includes(ans[k]))hints.push("Linking words such as का, की, के, में, से, पर and को come straight after the noun they belong to.");
+if(verbs.includes(tk[tk.length-1]))hints.push("The verb (here “"+esc(tk[tk.length-1])+"”) goes at the end of the phrase.");
+return `<div class="why"><b>Why it is wrong</b><ul><li>${first}</li></ul><b>Why <span class="hi">${esc(tk.join(" "))}</span> is right</b><ul>${hints.length?hints.map(x=>`<li>${x}</li>`).join(""):"<li>This is the order used in your word list. Read it aloud and notice how each word leads to the next.</li>"}</ul></div>`}
 const HOW={guided:"Step 1: choose the correct spelling. Step 2: write the spelling you chose. Then press Check to see the result, and Next for a new word.",pick:"Read the English meaning and tap the correct Hindi spelling. You see the result at once.",type:"Read the English meaning, write the Hindi word, then press Check.",spot:"One word in the phrase is spelt wrongly. Tap that word.",cloze:"Tap the word that fits the gap in the phrase.",order:"Tap the words in the right order, then press Check.",test:"20 questions, no hints. Your score and the words to review appear at the end."};
 const R={
 guided(){const d=pick(x=>variants(x.h).length>=2);if(!d)return none();cur=d;const o=shuf([d.h,...shuf(variants(d.h)).slice(0,3)]);let ch=null,done=0;
@@ -105,24 +174,24 @@ if(!$("inp")){$("s2").innerHTML=`<p class="task">Step 2 of 2: now write the spel
 const inp=$("inp");inp.focus();inp.onkeydown=e=>{if(e.key==="Enter")$("chk").click()};
 $("chk").onclick=()=>{if(done||!inp.value.trim())return;done=1;const typed=nf(inp.value),c1=ch===d.h,c2=typed===nf(d.h);
 bs.forEach(x=>{x.classList.remove("sel");if(x.textContent===d.h)x.classList.add("ok");else if(x.textContent===ch)x.classList.add("no")});inp.disabled=true;$("chk").hidden=true;
-record(d,c1&&c2);feedback(c1&&c2,d,`Your choice: ${c1?"right":"wrong"}. Your writing: ${c2?"right":diff(typed,d.h)}.`)}}})},
+record(d,c1&&c2);feedback(c1&&c2,d,`Your choice: ${c1?"right":"wrong"}. Your writing: ${c2?"right":diff(typed,d.h)}.`+(c1?"":whySpelling(ch,d.h,"your choice"))+(c2||(!c1&&typed===ch)?"":whySpelling(typed,d.h,"your writing")))}}})},
 pick(){const d=pick(x=>variants(x.h).length>=2);if(!d)return none();const o=shuf([d.h,...shuf(variants(d.h)).slice(0,3)]);cur=d;
 $("card").innerHTML=head("Which spelling is correct?",esc(d.e))+`<div class="opts">${o.map(t=>`<button class="opt hi">${esc(t)}</button>`).join("")}</div><div id="fb"></div>`;
-document.querySelectorAll(".opt").forEach(b=>b.onclick=()=>{if(cur.done)return;cur.done=1;const ok=b.textContent===d.h;b.classList.add(ok?"ok":"no");document.querySelectorAll(".opt").forEach(x=>{if(x.textContent===d.h)x.classList.add("ok")});record(d,ok);feedback(ok,d)})},
+document.querySelectorAll(".opt").forEach(b=>b.onclick=()=>{if(cur.done)return;cur.done=1;const ok=b.textContent===d.h;b.classList.add(ok?"ok":"no");document.querySelectorAll(".opt").forEach(x=>{if(x.textContent===d.h)x.classList.add("ok")});record(d,ok);feedback(ok,d,ok?"":whySpelling(b.textContent,d.h,"your choice"))})},
 type(){const d=pick(x=>x.e);if(!d)return none();cur=d;
 $("card").innerHTML=head("Write this in Hindi",esc(d.e))+`<input type="text" id="inp" lang="hi" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Type with your Hindi keyboard"><div class="row"><button class="btn" id="chk">Check</button><button class="btn alt" id="giv">Show answer</button></div><div id="fb"></div>`;
 const inp=$("inp");inp.focus();let done=0;
-const fin=(ok,giveup)=>{if(done)return;done=1;record(d,ok);inp.disabled=true;let ex="";if(!ok&&!giveup){ex=`You wrote: ${diff(nf(inp.value),d.h)}`}feedback(ok,d,ex)};
+const fin=(ok,giveup)=>{if(done)return;done=1;record(d,ok);inp.disabled=true;let ex="";if(!ok&&!giveup){ex=`You wrote: ${diff(nf(inp.value),d.h)}`+whySpelling(inp.value,d.h,"your answer")}if(!ok&&giveup)ex=whyRight(nf(d.h));feedback(ok,d,ex)};
 $("chk").onclick=()=>{if(!inp.value.trim())return;fin(nf(inp.value)===nf(d.h))};$("giv").onclick=()=>fin(false,1);inp.onkeydown=e=>{if(e.key==="Enter")$("chk").click()}},
 spot(){const d=pick(x=>x.t.length>=2&&x.t.some(w=>DEV.test(w)&&variants(w).length));if(!d)return none();cur=d;
 const ix=shuf(d.t.map((w,i)=>i).filter(i=>DEV.test(d.t[i])&&variants(d.t[i]).length))[0];const bad=shuf(variants(d.t[ix]))[0];const t=d.t.slice();t[ix]=bad;
 $("card").innerHTML=head("One word is misspelt. Tap it.","")+`<div class="toks">${t.map((w,i)=>`<button class="tok" data-i="${i}">${esc(w)}</button>`).join("")}</div><div id="fb"></div>`;
-let done=0;document.querySelectorAll(".tok").forEach(b=>b.onclick=()=>{if(done)return;done=1;const ok=+b.dataset.i===ix;b.classList.add(ok?"ok":"no");if(!ok)document.querySelector(`.tok[data-i="${ix}"]`).classList.add("ok");record(d,ok);feedback(ok,d,`The wrong word was <span class="x hi">${esc(bad)}</span>, correctly <span class="hi">${esc(d.t[ix])}</span>.`)})},
+let done=0;document.querySelectorAll(".tok").forEach(b=>b.onclick=()=>{if(done)return;done=1;const ok=+b.dataset.i===ix;b.classList.add(ok?"ok":"no");if(!ok)document.querySelector(`.tok[data-i="${ix}"]`).classList.add("ok");record(d,ok);feedback(ok,d,`The wrong word was <span class="x hi">${esc(bad)}</span>, correctly <span class="hi">${esc(d.t[ix])}</span>.`+(ok?"":`<div class="why"><ul><li><span class="hi">${esc(b.textContent)}</span> is spelt correctly, so it was not the mistake.</li></ul></div>`+whySpelling(bad,d.t[ix],"the misspelt word")))})},
 cloze(){const fw=x=>x.t.map((w,i)=>GROUPS.findIndex(g=>g.includes(w))>=0?i:-1).filter(i=>i>=0);const d=pick(x=>x.t.length>=2&&fw(x).length);if(!d)return none();cur=d;
 const ix=shuf(fw(d))[0],g=GROUPS.findIndex(g=>g.includes(d.t[ix])),o=shuf(GROUPS[g]).slice(0,4);if(!o.includes(d.t[ix]))o[0]=d.t[ix];
 const t=d.t.map((w,i)=>i===ix?'<span class="blank"></span>':esc(w)).join(" ");
 $("card").innerHTML=head("Pick the word that fits the gap",t,1)+`${d.e?`<p class="task">Meaning: ${esc(d.e)}</p>`:""}<div class="opts">${shuf(o).map(w=>`<button class="opt hi">${esc(w)}</button>`).join("")}</div><div id="fb"></div>`;
-let done=0;document.querySelectorAll(".opt").forEach(b=>b.onclick=()=>{if(done)return;done=1;const ok=b.textContent===d.t[ix];b.classList.add(ok?"ok":"no");document.querySelectorAll(".opt").forEach(x=>{if(x.textContent===d.t[ix])x.classList.add("ok")});record(d,ok);feedback(ok,d,RULE[g])})},
+let done=0;document.querySelectorAll(".opt").forEach(b=>b.onclick=()=>{if(done)return;done=1;const ok=b.textContent===d.t[ix];b.classList.add(ok?"ok":"no");document.querySelectorAll(".opt").forEach(x=>{if(x.textContent===d.t[ix])x.classList.add("ok")});record(d,ok);feedback(ok,d,ok?RULE[g]:whyCloze(b.textContent,d.t[ix],g,d.t[ix-1],d.t[ix+1]))})},
 order(){const d=pick(x=>x.t.length>=3&&x.t.length<=7&&new Set(x.t).size>1);if(!d)return none();cur=d;
 let sh=d.t.map((w,i)=>({w,i}));do{sh=shuf(sh)}while(sh.map(x=>x.w).join(" ")===d.h);let ans=[],done=0;
 $("card").innerHTML=head("Put the words in the right order",esc(d.e))+`<div class="ans" id="ans"></div><div class="chips" id="chips"></div><div class="row"><button class="btn" id="chk">Check</button><button class="btn alt" id="clr">Start over</button></div><div id="fb"></div>`;
@@ -130,11 +199,11 @@ const draw=()=>{$("ans").innerHTML=ans.map(x=>`<button class="chip" data-i="${x.
 $("ans").querySelectorAll(".chip").forEach((b,k)=>b.onclick=()=>{if(!done){ans.splice(k,1);draw()}});
 const rest=sh.filter(x=>!ans.includes(x));$("chips").querySelectorAll(".chip").forEach((b,k)=>b.onclick=()=>{if(!done){ans.push(rest[k]);draw()}})};draw();
 $("clr").onclick=()=>{if(!done){ans=[];draw()}};
-$("chk").onclick=()=>{if(done||ans.length<sh.length)return;done=1;const ok=ans.map(x=>x.w).join(" ")===d.h;record(d,ok);feedback(ok,d)}}};
+$("chk").onclick=()=>{if(done||ans.length<sh.length)return;done=1;const ok=ans.map(x=>x.w).join(" ")===d.h;record(d,ok);feedback(ok,d,ok?"":whyOrder(ans.map(x=>x.w),d.t))}}};
 function diff(a,b){const x=Array.from(a),y=Array.from(b),n=x.length,m=y.length,L=Array.from({length:n+1},()=>Array(m+1).fill(0));
 for(let i=n-1;i>=0;i--)for(let j=m-1;j>=0;j--)L[i][j]=x[i]===y[j]?L[i+1][j+1]+1:Math.max(L[i+1][j],L[i][j+1]);
 let i=0,j=0,o="";while(i<n){if(j<m&&x[i]===y[j]){o+=esc(x[i]);i++;j++}else if(j<m&&L[i+1][j]<L[i][j+1]){j++}else{o+=`<span class="x">${esc(x[i])}</span>`;i++}}return `<span class="hi">${o}</span>`}
-function none(){$("card").innerHTML="<p>No items fit this drill with the current filter. Try “words and phrases”.</p>"}
+function none(){$("card").innerHTML=setf==="weak"?"<p>No weak words right now. Words you miss will appear here, and each one leaves the list after you answer it correctly twice for every miss.</p>":"<p>No items fit this drill with the current filter. Try “words and phrases”.</p>"}
 function testStep(){if(!T)T={n:0,N:20,log:[]};if(T.n>=T.N){const w=T.log.filter(x=>!x.ok),s=T.N-w.length;
 $("card").innerHTML=`<p class="task">Test finished</p><div class="prompt big">${s} / ${T.N}</div>`+(w.length?`<p>To review:</p><table>${w.map(x=>`<tr><td class="hi">${esc(x.d.h)}</td><td>${esc(x.d.e)}</td></tr>`).join("")}</table>`:"<p>Every answer was right.</p>")+`<div class="row"><button class="btn" id="again">Take another test</button></div>`;
 $("again").onclick=()=>{T=null;render()};return}
@@ -142,7 +211,7 @@ T.n++;const n=T.n;R[Math.random()<.5?"pick":"type"]();$("card").insertAdjacentHT
 function render(){$("how").textContent=HOW[mode]||"";if(cur)last=cur.i;cur=null;if(mode==="test")testStep();else{T=null;R[mode]()}stats()}
 $("tabs").innerHTML=MODES.map(m=>`<button role="tab" data-m="${m[0]}" aria-selected="${m[0]===mode}">${m[1]}</button>`).join("");
 $("tabs").onclick=e=>{const b=e.target.closest("button");if(!b)return;mode=b.dataset.m;document.querySelectorAll("#tabs button").forEach(x=>x.setAttribute("aria-selected",x===b));render()};
-$("set").innerHTML=`<option value="all">All sets</option>`+SETS.map(s=>`<option value="${esc(s)}">${esc(lab(s))}</option>`).join("");
+$("set").innerHTML=`<option value="all">All sets</option><option value="weak">My weak words</option>`+SETS.map(s=>`<option value="${esc(s)}">${esc(lab(s))}</option>`).join("");
 $("set").onchange=e=>{setf=e.target.value;render()};
 $("scope").onchange=e=>{scope=e.target.value;render()};
 $("reset").onclick=()=>{if($("reset").dataset.s){S={};save();stats();$("reset").textContent="Clear my progress";delete $("reset").dataset.s}else{$("reset").dataset.s=1;$("reset").textContent="Tap again to confirm"}};
